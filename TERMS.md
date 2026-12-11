@@ -1,6 +1,6 @@
 # Tvali — გამოყენების წესები / Terms of Use
 
-**ძალაშია / Effective:** 2026 წლის 10 დეკემბრიდან / 10 December 2026
+**ძალაშია / Effective:** 2026 წლის 11 დეკემბრიდან / 11 December 2026
 
 [English version below](#english)
 
@@ -44,6 +44,13 @@ Tvali თქვენს **საკუთარ ტელეფონს ვე
 - ტრანსლაციის დროს Tvali შეტყობინებას აჩვენებს, რომ კამერა ჩართულია, თუ შეტყობინებები დაშვებულია. Android 12 და უფრო ახალ ვერსიებში სისტემა ეკრანის კუთხეში კამერის მწვანე ნიშანსაც აჩვენებს.
 - ეკრანის ჩაკეტვის ღილაკი ბატარეის დასაზოგად და ეკრანის დასაცავადაა გაკეთებული და არა კამერის დასამალად.
 - ნუ ეცდებით Tvali-ს ან ტელეფონის დამალვას იმ ადამიანებისგან, ვისაც კამერა იღებს.
+
+### ფასიანი პაკეტები და ლიცენზიის გასაღები
+
+- Tvali-ს ძირითადი ფუნქციები უფასოა. Standard და Pro პაკეტები დამატებით ფუნქციებს ხსნის (იხ. [README](README.md#პაკეტები)).
+- გადახდა Tvali-ში **ჯერ არ მუშაობს**. როცა დაემატება, ფასები და პირობები ისე მოქმედებს, როგორც მაღაზიაშია ნაჩვენები ყიდვის მომენტში.
+- ლიცენზიის გასაღები პირადია: არ გაასაჯაროოთ, არ გაყიდოთ და არ შეცვალოთ. შეცვლილი გასაღები არ მუშაობს.
+- გამოწერის გასაღები მასში ჩაწერილ თარიღამდე მუშაობს, ერთჯერადად ნაყიდი პაკეტისა კი სამუდამოდ.
 
 ### პასუხისმგებლობა
 
@@ -94,6 +101,13 @@ Tvali turns **your own phone into a webcam**. It is made for:
 - While streaming, Tvali shows a notification that the camera is on, if notifications are allowed. On Android 12 and newer, the system also shows a green camera dot in the corner of the screen.
 - The screen-lock button is there to save battery and protect the screen, not to hide the camera.
 - Do not try to hide Tvali or the phone from the people the camera sees.
+
+### Paid plans and licence keys
+
+- Tvali's main features are free. The Standard and Pro plans unlock more (see the [README](README.md#plans)).
+- Payments in Tvali are **not working yet**. When they are added, the prices and conditions shown in the Shop at the time of buying apply.
+- A licence key is personal: do not publish, sell or change it. A changed key does not work.
+- A subscription key works until the date written in it; a package bought once works for ever.
 
 ### Responsibility
 
