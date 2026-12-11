@@ -37,12 +37,12 @@
 - **სხვა ქსელიდან კავშირი** [Tailscale](https://tailscale.com)-ით, ტრაფიკის ავტომატური დაზოგვით.
 - **უსაფრთხოება**: ერთჯერადი პაროლი და სანდო ან მეგობრული მოწყობილობები. სიებში 1-ზე მეტი მოწყობილობისას სია იკეცება.
 - **სანდო = თქვენი ტელეფონები**: სანდო მხოლოდ ის ტელეფონი შეიძლება იყოს, რომელზეც იგივე email არის შეყვანილი, რაც კომპიუტერის პროფილში (ტელეფონზე: ეკრანის ზედა ნაწილში „თქვენი email“). სანდო ტელეფონების რაოდენობა პაკეტზეა დამოკიდებული: Free 1, Standard 2, Pro 4. ადგილი რომ შეივსება, ახალი ტელეფონის დასამატებლად ჯერ ერთ-ერთი კომპიუტერიდან წაშალეთ.
-- **დაკავებული რეჟიმი**: ჩამრთველი პროფილის პანელში, სახელის ზემოთ. პროფილის სურათს მწვანე რგოლი აქვს, როცა ტელეფონებს შეუძლიათ დაკავშირება, და წითელი, როცა რეჟიმი ჩართულია. ჩართვისას ვერცერთი ახალი ტელეფონი ვერ დაუკავშირდება, უკვე დაკავშირებულები მუშაობას აგრძელებენ. გამორთვისას ყველაფერი ჩვეულებრივად მუშაობს.
+- **დაკავებული რეჟიმი**: ჩამრთველი პარამეტრების გვერდზე, სახელის ზემოთ (პარამეტრები იხსნება მთავარი ფანჯრის ზედა კუთხეში პროფილის სურათზე დაჭერით). პროფილის სურათს მწვანე რგოლი აქვს, როცა ტელეფონებს შეუძლიათ დაკავშირება, და წითელი, როცა რეჟიმი ჩართულია. ჩართვისას ვერცერთი ახალი ტელეფონი ვერ დაუკავშირდება, უკვე დაკავშირებულები მუშაობას აგრძელებენ. გამორთვისას ყველაფერი ჩვეულებრივად მუშაობს.
 - **დაბლოკვა (Ignore)**: დაბლოკილი ტელეფონი ამ კომპიუტერს ვეღარ დაუკავშირდება და არც გკითხავთ, სანამ არ განბლოკავთ.
-- **პროფილი**: მომხმარებლის სახელი, რომელსაც დაკავშირებული ტელეფონები ხედავენ, და ელფოსტა, რომელიც მხოლოდ თქვენი ნებართვით ჩანს. სურათი აირჩევა Tvali-ს საკუთარი სურათებიდან.
-- **პარამეტრები**: ენა, Windows-თან ერთად გაშვება, დახურვისას საათთან დარჩენა, რა რეზოლუციით, ხმით და სად გაიხსნას ახალი ტელეფონი.
+- **პროფილი**: მომხმარებლის სახელი, რომელსაც დაკავშირებული ტელეფონები ხედავენ, ელფოსტა, რომელიც მხოლოდ თქვენი ნებართვით ჩანს, და ენა. სურათი აირჩევა Tvali-ს საკუთარი სურათებიდან. სურათი და სახელი მთავარი ფანჯრის თავშიც ჩანს.
+- **აპლიკაცია**: Windows-თან ერთად გაშვება, დახურვისას საათთან დარჩენა, რა რეზოლუციით, ხმით და სად გაიხსნას ახალი ტელეფონი, ვირტუალური კამერა, ყველა მონაცემის წაშლა. კონფიდენციალურობის პოლიტიკა და გამოყენების წესები „Tvali-ს შესახებ“ გვერდზეა.
 - Wi-Fi-ის გაწყვეტისას კავშირი 1 წუთის განმავლობაში თავისით აღდგება.
-- ენები: ქართული, English, Русский, Español (იცვლება პარამეტრებში).
+- ენები: ქართული, English, Русский, Español (იცვლება პროფილში).
 
 ### პაკეტები
 
@@ -108,12 +108,12 @@ Once installed, Tvali offers new versions by itself, on the computer and on the 
 - **Connect from another network** with [Tailscale](https://tailscale.com), with automatic data saving.
 - **Security**: one-time codes and trusted or friendly devices. With more than one device a list folds up.
 - **Trusted = your own phones**: only a phone with the same email as the computer's profile can be trusted (on the phone: "Your email" at the top of the screen). How many phones can be trusted depends on the plan: Free 1, Standard 2, Pro 4. When all places are taken, remove one on the computer to add a new phone.
-- **Busy mode**: a switch in the profile panel, above your name. The profile picture has a green ring while phones can connect and a red ring while busy mode is on. While it is on, no new phone can connect; phones already connected keep working. Turn it off to go back to normal.
+- **Busy mode**: a switch on the Settings page, above your name (Settings opens with the profile picture at the top of the main window). The profile picture has a green ring while phones can connect and a red ring while busy mode is on. While it is on, no new phone can connect; phones already connected keep working. Turn it off to go back to normal.
 - **Block (Ignore)**: a blocked phone can never connect to this computer, and you are not asked, until you unblock it.
-- **Profile**: a username that connected phones see, and an email shown only if you allow it. The picture is chosen from Tvali's own pictures.
-- **Settings**: language, start with Windows, stay near the clock when closed, and how a new phone opens (resolution, sound, where the picture goes).
+- **Profile**: a username that connected phones see, an email shown only if you allow it, and the language. The picture is chosen from Tvali's own pictures. The picture and the name are also at the top of the main window.
+- **App**: start with Windows, stay near the clock when closed, how a new phone opens (resolution, sound, where the picture goes), the virtual camera, and Delete all data. The privacy policy and terms of use are on the About Tvali page.
 - After a Wi-Fi drop, the connection comes back by itself within 1 minute.
-- Languages: Georgian, English, Russian, Spanish (changed in Settings).
+- Languages: Georgian, English, Russian, Spanish (changed in Profile).
 
 ### Plans
 
