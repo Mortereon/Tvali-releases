@@ -1,0 +1,170 @@
+# Tvali — კონფიდენციალურობის პოლიტიკა / Privacy Policy
+
+**ძალაშია / Effective:** 2026 წლის 10 დეკემბრიდან / 10 December 2026
+**აპლიკაციები / Apps:** Tvali Android-ისთვის და Tvali Windows-ისთვის / Tvali for Android and Tvali for Windows
+**დეველოპერი / Developer:** Mortereon — https://github.com/Mortereon
+
+[English version below](#english)
+
+---
+
+## ქართული
+
+### მოკლედ
+
+- Tvali ტელეფონის კამერას და მიკროფონს **თქვენს კომპიუტერთან** აკავშირებს. ვიდეო და ხმა ტელეფონიდან **პირდაპირ თქვენს კომპიუტერზე** მიდის და ჩვენს ან სხვის სერვერზე არ გადის.
+- Tvali-ს **ანგარიში არ სჭირდება** და მასში არ არის **რეკლამა, ანალიტიკა ან მომხმარებლის თვალთვალი**.
+- Tvali **ვიდეოს და ხმას არ იწერს** და არ ინახავს.
+- ინტერნეტთან Tvali მხოლოდ ქვემოთ, ნაწილში „ინტერნეტთან კავშირი“, ჩამოთვლილ შემთხვევებში უკავშირდება. შრიფტები Tvali-შია ჩაშენებული და ინტერნეტიდან არ იტვირთება.
+- Tvali-ს გამოყენებამდე გაეცანით [გამოყენების წესებს](TERMS.md): ფარული გადაღება და მოსმენა ბევრ ქვეყანაში დანაშაულია.
+
+### რას აგზავნის ტელეფონი კომპიუტერზე
+
+მხოლოდ იმ კომპიუტერზე, რომელსაც თავად დაუკავშირდებით:
+
+- კამერის ვიდეოს;
+- მიკროფონის ხმას, თუ ხმა ჩართულია;
+- ტელეფონის მოდელს, მაგ. „Xiaomi 13T“;
+- მოწყობილობის იდენტიფიკატორს. ის Android-ის იდენტიფიკატორისგან ცალმხრივი ჰეშით იქმნება, ამიტომ მისგან საწყისი იდენტიფიკატორის აღდგენა შეუძლებელია. კომპიუტერი მას თქვენი ტელეფონის საცნობად იყენებს;
+- ბატარეის დონეს, დამუხტვის მდგომარეობას და ტემპერატურას. ეს მონაცემები კომპიუტერის ეკრანზე ჩანს;
+- კამერის მდგომარეობას: ზუმი, ფანარი, რეზოლუცია, რომელი კამერაა ჩართული, ეკრანის მიმართულება.
+
+ტელეფონის IP მისამართს კომპიუტერი კავშირიდან თავად ხედავს.
+
+### რა ინახება ტელეფონზე
+
+- მოწყობილობის იდენტიფიკატორი;
+- შენახული კომპიუტერები: IP მისამართი, თქვენ მიერ დარქმეული სახელი და სანდოობის საიდუმლო გასაღები;
+- პარამეტრები: ენა, რეზოლუცია, ხმა, ხმაურის ჩახშობის რეჟიმი და ის, რომ პირველ გაშვებაზე გაფრთხილება წაიკითხეთ.
+
+ყველაფერი მხოლოდ აპის შიგნით ინახება და აპის წაშლისას იშლება. შენახული კომპიუტერის წაშლა აპშიც შეგიძლიათ.
+
+### რა ინახება კომპიუტერზე
+
+- სანდო და მეგობრული მოწყობილობები: მოწყობილობის იდენტიფიკატორი, სახელი, მოდელი, IP მისამართი და სანდოობის საიდუმლო გასაღები;
+- პარამეტრები: ენა, „რამდენიმე ტელეფონი ერთდროულად“ და ის, რომ პირველ გაშვებაზე გაფრთხილება წაიკითხეთ.
+
+ეს მონაცემები ინახება ფოლდერში `%APPDATA%\Tvali`. მოწყობილობის წაშლა Tvali-შივე შეგიძლიათ ნაგვის ყუთის ღილაკით. Tvali-ს წაშლის შემდეგ ეს ფოლდერი შეიძლება დარჩეს, ამიტომ სრულად გასასუფთავებლად ხელით წაშალეთ.
+
+### ვირტუალური კამერა და „ხმა ზარში“
+
+- **„Tvali Camera“**: ტელეფონის სურათი კომპიუტერის მეხსიერების გავლით მიდის იმ პროგრამაში, რომელშიც კამერად აირჩევთ (WhatsApp, Zoom, Discord და სხვ.). ამის შემდეგ სურათს ის პროგრამა თავისი წესებით ამუშავებს.
+- **„ხმა ზარში“**: ტელეფონის ხმა VB-CABLE-ში (VB-Audio-ს ცალკე პროგრამა) გადაეცემა და იქიდან იმ პროგრამაში მიდის, რომელშიც მიკროფონად „CABLE Output“-ს აირჩევთ.
+
+### ინტერნეტთან კავშირი
+
+1. **განახლებები (GitHub).** ტელეფონი და კომპიუტერი ახალ ვერსიას GitHub-ზე ამოწმებენ (`api.github.com`, `github.com`) და განახლებაც იქიდან ჩამოიტვირთება. ამ დროს GitHub ხედავს თქვენს IP მისამართს: https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
+2. **VB-CABLE.** ღილაკი „VB-CABLE-ის ჩამოტვირთვა“ vb-audio.com-ს ბრაუზერში მხოლოდ მაშინ ხსნის, როცა მას თავად დააჭერთ.
+3. **Tailscale.** სხვა ქსელიდან დასაკავშირებლად თუ Tailscale-ს იყენებთ, ის Tailscale-ის წესებით მუშაობს: https://tailscale.com/privacy-policy
+
+### უსაფრთხოება
+
+- ახალი ტელეფონი კომპიუტერს მხოლოდ კომპიუტერზე ნაჩვენები ერთჯერადი პაროლით ან თქვენი დადასტურებით უკავშირდება. სანდო მოწყობილობას შემთხვევითი საიდუმლო გასაღები აქვს.
+- **სახლის ან ოფისის Wi-Fi-ში ვიდეო და ხმა დაშიფვრის გარეშე მიდის.** ამიტომ Tvali მხოლოდ ისეთ ქსელში გამოიყენეთ, რომელსაც ენდობით. Tailscale-ით ტრაფიკი დაშიფრულია, USB კაბელით კი ქსელში საერთოდ არ გადის.
+- USB კავშირისთვის Tvali-ში ჩაშენებულია Google-ის `adb`. Tvali მას მხოლოდ ერთი რამისთვის იყენებს: ტელეფონის კავშირს კაბელით თქვენს კომპიუტერზე გადაამისამართებს.
+
+### Android-ის ნებართვები
+
+| ნებართვა | რისთვის |
+|---|---|
+| კამერა | ვიდეო კომპიუტერისთვის |
+| მიკროფონი | ხმა კომპიუტერისთვის (თუ ჩართავთ) |
+| ინტერნეტი, ქსელის და Wi-Fi-ის მდგომარეობა | კომპიუტერთან კავშირი, განახლების შემოწმება, ტრაფიკის დაზოგვა მობილურ ინტერნეტზე |
+| ფონური სერვისი (კამერა, მიკროფონი), Wake lock, ბატარეის ოპტიმიზაციის გამორთვის მოთხოვნა | ტრანსლაცია არ წყდება, როცა ეკრანი ჩაქრება |
+| შეტყობინებები | შეტყობინება, რომ ტრანსლაცია მიმდინარეობს |
+| მოწყობილობის ადმინისტრატორი (მხოლოდ ეკრანის ჩაკეტვა) | „თვალის“ ღილაკით ეკრანის ჩაკეტვა ტრანსლაციის დროს. სხვა არაფრისთვის გამოიყენება და მისი გამორთვა პარამეტრებში შეგიძლიათ |
+| აპების დაყენება | Tvali-ს განახლების დაყენება GitHub-იდან |
+
+### ბავშვები
+
+Tvali ბავშვებზე არ არის გათვლილი და არავისგან, მათ შორის ბავშვებისგან, მონაცემებს არ აგროვებს.
+
+### ცვლილებები
+
+ამ პოლიტიკის ყოველი ცვლილება აქ გამოქვეყნდება, ახალი თარიღით.
+
+### კონტაქტი
+
+კითხვები შეგიძლიათ დაგვიტოვოთ აქ: https://github.com/Mortereon/Tvali-releases/issues
+
+---
+
+<a id="english"></a>
+## English
+
+### In short
+
+- Tvali connects your phone's camera and microphone to **your own computer**. Video and sound go **directly from the phone to your computer**. They do not pass through any server, ours or anyone else's.
+- Tvali has **no accounts**, and contains **no ads, no analytics and no user tracking**.
+- Tvali **does not record or store** video or sound.
+- Tvali connects to the internet only in the cases listed below, under "Internet connections". Its fonts come with the app and are not loaded from the internet.
+- Before using Tvali, read the [Terms of Use](TERMS.md): secret filming and listening is a crime in many countries.
+
+### What the phone sends to the computer
+
+Only to the computer you connect to yourself:
+
+- the camera video;
+- the microphone sound, if sound is on;
+- the phone model, e.g. "Xiaomi 13T";
+- a device identifier. It is made from Android's identifier with a one-way hash, so the original identifier cannot be recovered from it. The computer uses it to recognise your phone;
+- battery level, charging state and temperature, which are shown on the computer;
+- camera state: zoom, flashlight, resolution, which camera is on, screen orientation.
+
+The computer sees the phone's IP address from the connection itself.
+
+### What is stored on the phone
+
+- the device identifier;
+- saved computers: IP address, the name you gave it, and a secret trust key;
+- settings: language, resolution, sound, noise-reduction mode, and that you read the first-start notice.
+
+Everything is stored only inside the app and is removed when you uninstall it. You can also delete a saved computer in the app.
+
+### What is stored on the computer
+
+- trusted and friendly devices: device identifier, name, model, IP address and a secret trust key;
+- settings: language, "several phones at once", and that you read the first-start notice.
+
+This data is kept in the folder `%APPDATA%\Tvali`. You can delete a device in Tvali with its trash-can button. This folder may remain after you uninstall Tvali, so delete it by hand to remove everything.
+
+### Virtual camera and "Sound in calls"
+
+- **"Tvali Camera"**: the phone's picture passes through the computer's memory to the app you choose it in (WhatsApp, Zoom, Discord and others). From there, that app handles the picture under its own rules.
+- **"Sound in calls"**: the phone's sound is handed to VB-CABLE (a separate program by VB-Audio). From there it goes to the app where you choose "CABLE Output" as the microphone.
+
+### Internet connections
+
+1. **Updates (GitHub).** The phone and the computer check GitHub for a new version (`api.github.com`, `github.com`), and updates are downloaded from there. GitHub sees your IP address when this happens: https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
+2. **VB-CABLE.** The "Download VB-CABLE" button opens vb-audio.com in your browser only when you press it.
+3. **Tailscale.** If you use Tailscale to connect from another network, it works under Tailscale's own rules: https://tailscale.com/privacy-policy
+
+### Security
+
+- A new phone connects only with the one-time code shown on the computer, or with your approval. A trusted device has a random secret key.
+- **On a home or office Wi-Fi network, video and sound are sent unencrypted.** Use Tvali only on networks you trust. With Tailscale the traffic is encrypted, and over a USB cable it does not go through the network at all.
+- For USB connections Tvali includes Google's `adb`. Tvali uses it for one thing only: to route the phone's connection over the cable to your computer.
+
+### Android permissions
+
+| Permission | Why |
+|---|---|
+| Camera | video for the computer |
+| Microphone | sound for the computer (if you turn it on) |
+| Internet, network and Wi-Fi state | connecting to the computer, checking for updates, data saver on mobile data |
+| Foreground service (camera, microphone), wake lock, request to ignore battery optimisation | the stream keeps running when the screen goes off |
+| Notifications | the notice that streaming is on |
+| Device administrator (screen lock only) | locking the screen with the "eye" button while streaming. It is used for nothing else, and you can turn it off in Settings |
+| Install apps | installing a Tvali update from GitHub |
+
+### Children
+
+Tvali is not directed at children and does not collect data from anyone, children included.
+
+### Changes
+
+Every change to this policy will be published here, with a new date.
+
+### Contact
+
+You can leave questions here: https://github.com/Mortereon/Tvali-releases/issues
