@@ -1,6 +1,6 @@
 # Tvali — კონფიდენციალურობის პოლიტიკა / Privacy Policy
 
-**ძალაშია / Effective:** 2026 წლის 10 დეკემბრიდან / 10 December 2026
+**ძალაშია / Effective:** 2026 წლის 11 დეკემბრიდან / 11 December 2026
 **აპლიკაციები / Apps:** Tvali Android-ისთვის და Tvali Windows-ისთვის / Tvali for Android and Tvali for Windows
 **დეველოპერი / Developer:** Mortereon — https://github.com/Mortereon
 
@@ -31,6 +31,16 @@
 
 ტელეფონის IP მისამართს კომპიუტერი კავშირიდან თავად ხედავს.
 
+### რას აგზავნის კომპიუტერი ტელეფონზე
+
+მხოლოდ იმ ტელეფონზე, რომელიც მას უკავშირდება და რომელსაც დაკავშირების უფლებას აძლევთ:
+
+- პროფილის მომხმარებლის სახელს, ან, თუ ის მითითებული არ არის, კომპიუტერის სახელს;
+- ელფოსტას, **მხოლოდ თუ** პროფილში ჩართეთ „ჩემი ელფოსტა დაკავშირებულ ტელეფონებს ეჩვენოს“. ნაგულისხმევად გამორთულია;
+- კამერის მართვის ბრძანებებს (ზუმი, ფანარი, რეზოლუცია და სხვ.) და სანდოობის საიდუმლო გასაღებს, თუ ტელეფონს სანდოდ ან მეგობრულად შეინახავთ.
+
+დაბლოკილ ტელეფონს კომპიუტერი არაფერს უგზავნის, გარდა იმისა, რომ კავშირი ვერ დამყარდა.
+
 ### რა ინახება ტელეფონზე
 
 - მოწყობილობის იდენტიფიკატორი;
@@ -42,9 +52,12 @@
 ### რა ინახება კომპიუტერზე
 
 - სანდო და მეგობრული მოწყობილობები: მოწყობილობის იდენტიფიკატორი, სახელი, მოდელი, IP მისამართი და სანდოობის საიდუმლო გასაღები;
-- პარამეტრები: ენა, „რამდენიმე ტელეფონი ერთდროულად“ და ის, რომ პირველ გაშვებაზე გაფრთხილება წაიკითხეთ.
+- დაბლოკილი მოწყობილობები: მოწყობილობის იდენტიფიკატორი, სახელი, მოდელი, IP მისამართი და დაბლოკვის თარიღი;
+- პროფილი: მომხმარებლის სახელი, ელფოსტა, „ელფოსტის ჩვენების“ ჩამრთველი და არჩეული სურათი (Tvali-ს საკუთარი სურათებიდან);
+- პარამეტრები: ენა, ერთდროულად რამდენი ტელეფონი, ის, რომ პირველ გაშვებაზე გაფრთხილება წაიკითხეთ, და პარამეტრების გვერდის მნიშვნელობები;
+- ლიცენზიის გასაღები, თუ შეიყვანეთ. მასში წერია პაკეტი, ვადა და ის სახელი ან ელფოსტა, რომელზეც გაიცა. გასაღები ამ კომპიუტერზე ციფრული ხელმოწერით მოწმდება, ინტერნეტის გარეშე.
 
-ეს მონაცემები ინახება ფოლდერში `%APPDATA%\Tvali`. მოწყობილობის წაშლა Tvali-შივე შეგიძლიათ ნაგვის ყუთის ღილაკით. Tvali-ს წაშლის შემდეგ ეს ფოლდერი შეიძლება დარჩეს, ამიტომ სრულად გასასუფთავებლად ხელით წაშალეთ.
+ეს მონაცემები ინახება ფოლდერში `%APPDATA%\netcam-desktop`. მოწყობილობის წაშლა Tvali-შივე შეგიძლიათ ნაგვის ყუთის ღილაკით, ხოლო ყველაფრის ერთად წაშლა: პროფილი → პარამეტრები → „ყველა მონაცემის წაშლა“ (ენა და ლიცენზია რჩება; ლიცენზიის წაშლა მაღაზიაშია). Tvali-ს წაშლის შემდეგ ეს ფოლდერი შეიძლება დარჩეს, ამიტომ სრულად გასასუფთავებლად ხელით წაშალეთ.
 
 ### ვირტუალური კამერა და „ხმა ზარში“
 
@@ -113,6 +126,16 @@ Only to the computer you connect to yourself:
 
 The computer sees the phone's IP address from the connection itself.
 
+### What the computer sends to the phone
+
+Only to a phone that connects to it and that you allow to connect:
+
+- your profile username or, if you have not set one, the computer's name;
+- your email, **only if** you turn on "Show my email to connected phones" in your profile. It is off by default;
+- camera control commands (zoom, flashlight, resolution and so on), and a secret trust key if you save the phone as trusted or friendly.
+
+A blocked phone receives nothing from the computer except that the connection failed.
+
 ### What is stored on the phone
 
 - the device identifier;
@@ -124,9 +147,12 @@ Everything is stored only inside the app and is removed when you uninstall it. Y
 ### What is stored on the computer
 
 - trusted and friendly devices: device identifier, name, model, IP address and a secret trust key;
-- settings: language, "several phones at once", and that you read the first-start notice.
+- blocked devices: device identifier, name, model, IP address and the date it was blocked;
+- profile: username, email, the "show my email" switch and the chosen picture (from Tvali's own pictures);
+- settings: language, how many phones at once, that you read the first-start notice, and the values on the Settings page;
+- a licence key, if you entered one. It contains the plan, the end date and the name or email it was issued to. The key is checked on this computer with a digital signature, without the internet.
 
-This data is kept in the folder `%APPDATA%\Tvali`. You can delete a device in Tvali with its trash-can button. This folder may remain after you uninstall Tvali, so delete it by hand to remove everything.
+This data is kept in the folder `%APPDATA%\netcam-desktop`. You can delete a device in Tvali with its trash-can button, or everything at once in Profile → Settings → "Delete all data" (the language and the licence stay; the licence is removed in the Shop). This folder may remain after you uninstall Tvali, so delete it by hand to remove everything.
 
 ### Virtual camera and "Sound in calls"
 
