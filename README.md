@@ -17,22 +17,43 @@
 
 დაყენების შემდეგ ახალ ვერსიებს Tvali თავად შემოგთავაზებთ, კომპიუტერზეც და ტელეფონზეც.
 
-> ინსტალერს ციფრული ხელმოწერა არ აქვს, ამიტომ Windows შეიძლება გაფრთხილებას აჩვენოს: **More info → Run anyway**.
-> APK-ის დასაყენებლად ტელეფონზე უნდა დაუშვათ „უცნობი წყაროდან დაყენება“.
+> Windows-ის ინსტალერს ციფრული ხელმოწერა ჯერ არ აქვს, ამიტომ პირველ დაყენებაზე Windows შეიძლება გაფრთხილებას აჩვენოს: **More info → Run anyway**. განახლებებზე ეს აღარ ჩნდება.
+> APK-ის დასაყენებლად ტელეფონზე უნდა დაუშვათ „უცნობი წყაროდან დაყენება“. Google Play Protect-მა ან ტელეფონის სკანერმა (მაგ. Xiaomi) შეიძლება აპი შეამოწმოს, რადგან ის Google Play-დან არ არის.
+
+> **ვერსია 0.3.37-დან** ტელეფონის Tvali საკუთარი მუდმივი ხელმოწერითაა და Android-ში ახალი სახელი აქვს (`ge.tvali.app`). თუ 0.3.36 ან უფრო ძველი გიყენიათ, ახალი ვერსია ცალკე აპად დაიყენება. Tvali თავად შემოგთავაზებთ ძველის წაშლას, კომპიუტერები კი ერთხელ თავიდან უნდა დაამატოთ.
 
 ## შესაძლებლობები
 
-- **Full HD, 2K, 4K**: უფასოდ, წყლის ნიშნის გარეშე.
-- **„Tvali Camera“**: ვირტუალური კამერა WhatsApp-ისთვის, Messenger-ისთვის, Discord-ისთვის, Zoom-ისთვის, Teams-ისთვის და ბრაუზერისთვის. მუშაობს Windows 11-ზე და Windows 10-ზე.
-- **ხმა**: ტელეფონის მიკროფონი კომპიუტერზე ისმის. ხმაურის ჩახშობას სამი რეჟიმი აქვს, ძლიერი რეჟიმი ხელოვნურ ინტელექტს იყენებს. უფასო [VB-CABLE](https://vb-audio.com/Cable/)-ით ტელეფონის ხმა ზარშიც წავა მიკროფონად.
-- **4 ტელეფონი ერთდროულად**, თითოეული თავის ფანჯარაში.
-- **მართვა კომპიუტერიდან**: ზუმი, ფანარი, წინა/უკანა კამერა, რეზოლუცია, ფოკუსი დაწკაპუნებით, ხმის სიმაღლე, პაუზა და STOP.
+- **360p და HD** უფასოდ, **Full HD და 2K** Standard-ში, **4K** Pro-ში. წყლის ნიშნის გარეშე. სურათი ყოველთვის ფართოა (16:9).
+- **„Tvali Camera“** (Pro): ვირტუალური კამერა WhatsApp-ისთვის, Messenger-ისთვის, Discord-ისთვის, Zoom-ისთვის, Teams-ისთვის და ბრაუზერისთვის. მუშაობს Windows 11-ზე და Windows 10-ზე.
+- **ხმა**: ტელეფონის მიკროფონი კომპიუტერზე ისმის. ხმაურის ჩახშობას სამი რეჟიმი აქვს, ძლიერი რეჟიმი (Pro) ხელოვნურ ინტელექტს იყენებს. უფასო [VB-CABLE](https://vb-audio.com/Cable/)-ით ტელეფონის ხმა ზარშიც წავა მიკროფონად.
+- **რამდენიმე ტელეფონი ერთდროულად**: Standard-ში 2-მდე, Pro-ში 4-მდე. რაოდენობას სლაიდერით ირჩევთ.
+- **გამოსახულება იქ, სადაც გინდათ**: Tvali-ს მარჯვნივ მიბმული, ცალკე ფანჯარაში ან დამალული. დამალულ გამოსახულებას ხმაც ეთიშება.
+- **მართვა კომპიუტერიდან**, ტელეფონის ჩარჩოს ისრით გამოსაშლელ პანელში ან ცალკე ფანჯარაში გამოსახულების გვერდით: ზუმი, ფანარი, წინა/უკანა კამერა, რეზოლუცია, ფოკუსი დაწკაპუნებით, ხმის სიმაღლე, ხმაურის ჩახშობა, პაუზა და STOP.
+- **ზუმის ჯოისტიკი**: გადიდებისას გადიდებულ ადგილს კადრში ნებისმიერ კიდემდე გადაადგილებთ.
+- **ტაიმერი** (Standard, Pro): მიუთითეთ წუთები და ტრანსლაცია დროის გასვლისას თავად გაითიშება.
 - **ტელეფონზე**: ზუმი ორი თითით, ფოკუსი თითის დაჭერით, მიკროფონის ღილაკი, ეკრანის ჩაკეტვა ტრანსლაციის დროს.
 - **USB კაბელით კავშირი** Wi-Fi-ის გარეშე.
 - **სხვა ქსელიდან კავშირი** [Tailscale](https://tailscale.com)-ით, ტრაფიკის ავტომატური დაზოგვით.
-- **უსაფრთხოება**: ერთჯერადი პაროლი და სანდო ან მეგობრული მოწყობილობები.
+- **უსაფრთხოება**: ერთჯერადი პაროლი და სანდო ან მეგობრული მოწყობილობები. სიებში 1-ზე მეტი მოწყობილობისას სია იკეცება.
+- **დაბლოკვა (Ignore)**: დაბლოკილი ტელეფონი ამ კომპიუტერს ვეღარ დაუკავშირდება და არც გკითხავთ, სანამ არ განბლოკავთ.
+- **პროფილი**: მომხმარებლის სახელი, რომელსაც დაკავშირებული ტელეფონები ხედავენ, და ელფოსტა, რომელიც მხოლოდ თქვენი ნებართვით ჩანს. სურათი აირჩევა Tvali-ს საკუთარი სურათებიდან.
+- **პარამეტრები**: Windows-თან ერთად გაშვება, დახურვისას საათთან დარჩენა, რა რეზოლუციით, ხმით და სად გაიხსნას ახალი ტელეფონი.
 - Wi-Fi-ის გაწყვეტისას კავშირი 1 წუთის განმავლობაში თავისით აღდგება.
 - ენები: ქართული, English, Русский, Español.
+
+### პაკეტები
+
+| | უფასო | Standard | Pro |
+|---|---|---|---|
+| 360p, HD, ხმა, USB, მართვა კომპიუტერიდან | ✓ | ✓ | ✓ |
+| Full HD, 2K, ტაიმერი | | ✓ | ✓ |
+| ტელეფონი ერთდროულად | 1 | 2 | 4 |
+| 4K, ხმაურის ძლიერი ჩახშობა, „Tvali Camera“ | | | ✓ |
+| გამოწერა | | $5 / თვე | $8 / თვე |
+| ერთჯერადად, სამუდამოდ | | $59.99 (Standard პაკეტი) | $95.99 (სრული პაკეტი) |
+
+გადახდა ჯერ არ მუშაობს. ლიცენზიის გასაღები შეგყავთ: პროფილი → მაღაზია → ლიცენზიის გასაღები.
 
 ## როგორ დავიწყოთ
 
@@ -65,22 +86,43 @@ Latest version: **[Releases](https://github.com/Mortereon/Tvali-releases/release
 
 Once installed, Tvali offers new versions by itself, on the computer and on the phone.
 
-> The installer has no digital signature, so Windows may show a warning: **More info → Run anyway**.
-> To install the APK, allow "install from unknown sources" on the phone.
+> The Windows installer has no digital signature yet, so on the first install Windows may show a warning: **More info → Run anyway**. Updates don't show it.
+> To install the APK, allow "install from unknown sources" on the phone. Google Play Protect or the phone's own scanner (e.g. Xiaomi) may check the app, because it doesn't come from Google Play.
+
+> **From version 0.3.37** the phone app is signed with Tvali's own permanent key and has a new Android name (`ge.tvali.app`). If you have 0.3.36 or older, the new version installs as a separate app: Tvali offers to remove the old one, and you add your computers again once.
 
 ### Features
 
-- **Full HD, 2K, 4K**: free, no watermark.
-- **"Tvali Camera"**: a virtual camera for WhatsApp, Messenger, Discord, Zoom, Teams and browsers. Works on Windows 11 and Windows 10.
-- **Sound**: the phone's microphone plays on the computer. Noise reduction has three modes; the strong mode uses AI. With the free [VB-CABLE](https://vb-audio.com/Cable/) the phone's sound can also go into calls as a microphone.
-- **4 phones at once**, each in its own window.
-- **Control from the computer**: zoom, flashlight, front/back camera, resolution, click-to-focus, volume, pause and STOP.
+- **360p and HD** free, **Full HD and 2K** in Standard, **4K** in Pro. No watermark. The picture is always wide (16:9).
+- **"Tvali Camera"** (Pro): a virtual camera for WhatsApp, Messenger, Discord, Zoom, Teams and browsers. Works on Windows 11 and Windows 10.
+- **Sound**: the phone's microphone plays on the computer. Noise reduction has three modes; the strong mode (Pro) uses AI. With the free [VB-CABLE](https://vb-audio.com/Cable/) the phone's sound can also go into calls as a microphone.
+- **Several phones at once**: up to 2 in Standard, up to 4 in Pro. Choose how many with a slider.
+- **The picture where you want it**: docked to the right of Tvali, in its own window, or hidden. A hidden picture is silent too.
+- **Control from the computer**, in the panel opened with the arrow on the phone's frame or beside the picture in its own window: zoom, flashlight, front/back camera, resolution, click-to-focus, volume, noise reduction, pause and STOP.
+- **Zoom joystick**: when zoomed in, move the zoomed area anywhere in the frame, up to every edge.
+- **Timer** (Standard, Pro): enter minutes and the stream stops by itself when the time is up.
 - **On the phone**: two-finger zoom, focus by holding a finger, a microphone button, screen lock while streaming.
 - **USB cable connection**, no Wi-Fi needed.
 - **Connect from another network** with [Tailscale](https://tailscale.com), with automatic data saving.
-- **Security**: one-time codes and trusted or friendly devices.
+- **Security**: one-time codes and trusted or friendly devices. With more than one device a list folds up.
+- **Block (Ignore)**: a blocked phone can never connect to this computer, and you are not asked, until you unblock it.
+- **Profile**: a username that connected phones see, and an email shown only if you allow it. The picture is chosen from Tvali's own pictures.
+- **Settings**: start with Windows, stay near the clock when closed, and how a new phone opens (resolution, sound, where the picture goes).
 - After a Wi-Fi drop, the connection comes back by itself within 1 minute.
 - Languages: Georgian, English, Russian, Spanish.
+
+### Plans
+
+| | Free | Standard | Pro |
+|---|---|---|---|
+| 360p, HD, sound, USB, control from the computer | ✓ | ✓ | ✓ |
+| Full HD, 2K, timer | | ✓ | ✓ |
+| Phones at once | 1 | 2 | 4 |
+| 4K, strong noise reduction, "Tvali Camera" | | | ✓ |
+| Subscription | | $5 / month | $8 / month |
+| Once, for ever | | $59.99 (Standard package) | $95.99 (Full package) |
+
+Payments are not working yet. A licence key goes in Profile → Shop → Licence key.
 
 ### Getting started
 
