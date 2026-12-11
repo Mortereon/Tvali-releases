@@ -25,6 +25,7 @@
 - კამერის ვიდეოს;
 - მიკროფონის ხმას, თუ ხმა ჩართულია;
 - ტელეფონის მოდელს, მაგ. „Xiaomi 13T“;
+- თქვენს ელფოსტას, თუ ის ტელეფონზე შეიყვანეთ. კომპიუტერი მას მხოლოდ იმის გადასაწყვეტად იყენებს, შეიძლება თუ არა ტელეფონი სანდო იყოს (სანდო მხოლოდ კომპიუტერის პროფილის იგივე ელფოსტით შეიძლება);
 - მოწყობილობის იდენტიფიკატორს. ის Android-ის იდენტიფიკატორისგან ცალმხრივი ჰეშით იქმნება, ამიტომ მისგან საწყისი იდენტიფიკატორის აღდგენა შეუძლებელია. კომპიუტერი მას თქვენი ტელეფონის საცნობად იყენებს;
 - ბატარეის დონეს, დამუხტვის მდგომარეობას და ტემპერატურას. ეს მონაცემები კომპიუტერის ეკრანზე ჩანს;
 - კამერის მდგომარეობას: ზუმი, ფანარი, რეზოლუცია, რომელი კამერაა ჩართული, ეკრანის მიმართულება.
@@ -45,13 +46,14 @@
 
 - მოწყობილობის იდენტიფიკატორი;
 - შენახული კომპიუტერები: IP მისამართი, თქვენ მიერ დარქმეული სახელი და სანდოობის საიდუმლო გასაღები;
+- თქვენი ელფოსტა, თუ შეიყვანეთ;
 - პარამეტრები: ენა, რეზოლუცია, ხმა, ხმაურის ჩახშობის რეჟიმი და ის, რომ პირველ გაშვებაზე გაფრთხილება წაიკითხეთ.
 
 ყველაფერი მხოლოდ აპის შიგნით ინახება და აპის წაშლისას იშლება. შენახული კომპიუტერის წაშლა აპშიც შეგიძლიათ.
 
 ### რა ინახება კომპიუტერზე
 
-- სანდო და მეგობრული მოწყობილობები: მოწყობილობის იდენტიფიკატორი, სახელი, მოდელი, IP მისამართი და სანდოობის საიდუმლო გასაღები;
+- სანდო და მეგობრული მოწყობილობები: მოწყობილობის იდენტიფიკატორი, სახელი, მოდელი, IP მისამართი, ტელეფონის ელფოსტა და სანდოობის საიდუმლო გასაღები;
 - დაბლოკილი მოწყობილობები: მოწყობილობის იდენტიფიკატორი, სახელი, მოდელი, IP მისამართი და დაბლოკვის თარიღი;
 - პროფილი: მომხმარებლის სახელი, ელფოსტა, „ელფოსტის ჩვენების“ ჩამრთველი და არჩეული სურათი (Tvali-ს საკუთარი სურათებიდან);
 - პარამეტრები: ენა, ერთდროულად რამდენი ტელეფონი, ის, რომ პირველ გაშვებაზე გაფრთხილება წაიკითხეთ, და პარამეტრების გვერდის მნიშვნელობები;
@@ -120,6 +122,7 @@ Only to the computer you connect to yourself:
 - the camera video;
 - the microphone sound, if sound is on;
 - the phone model, e.g. "Xiaomi 13T";
+- your email, if you entered it on the phone. The computer uses it only to decide whether the phone can be trusted (only with the same email as the computer's profile);
 - a device identifier. It is made from Android's identifier with a one-way hash, so the original identifier cannot be recovered from it. The computer uses it to recognise your phone;
 - battery level, charging state and temperature, which are shown on the computer;
 - camera state: zoom, flashlight, resolution, which camera is on, screen orientation.
@@ -140,13 +143,14 @@ A blocked phone receives nothing from the computer except that the connection fa
 
 - the device identifier;
 - saved computers: IP address, the name you gave it, and a secret trust key;
+- your email, if you entered it;
 - settings: language, resolution, sound, noise-reduction mode, and that you read the first-start notice.
 
 Everything is stored only inside the app and is removed when you uninstall it. You can also delete a saved computer in the app.
 
 ### What is stored on the computer
 
-- trusted and friendly devices: device identifier, name, model, IP address and a secret trust key;
+- trusted and friendly devices: device identifier, name, model, IP address, the phone's email and a secret trust key;
 - blocked devices: device identifier, name, model, IP address and the date it was blocked;
 - profile: username, email, the "show my email" switch and the chosen picture (from Tvali's own pictures);
 - settings: language, how many phones at once, that you read the first-start notice, and the values on the Settings page;
