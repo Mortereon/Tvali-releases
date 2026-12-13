@@ -62,6 +62,7 @@
 - პარამეტრები: ენა, ერთდროულად რამდენი ტელეფონი, ის, რომ პირველ გაშვებაზე გაფრთხილება წაიკითხეთ, და პარამეტრების გვერდის მნიშვნელობები;
 - ლიცენზიის გასაღები, თუ შეიყვანეთ. მასში წერია პაკეტი, ვადა და ის სახელი ან ელფოსტა, რომელზეც გაიცა. გასაღები ამ კომპიუტერზე ციფრული ხელმოწერით მოწმდება, ინტერნეტის გარეშე;
 - ვირტუალური კამერის ფონის სურათი, თუ აირჩიეთ (მისი ასლი, JPEG);
+- კავშირის მცდელობების ჟურნალი (`network.log`): სხვა მოწყობილობების IP მისამართი, დრო და შედეგი (მაგ. „დაშიფრული კავშირი“, „უარი: არასწორი პაროლი“). ის მხოლოდ ამ კომპიუტერზე ინახება, არსად იგზავნება და პრობლემის მოსაძებნად გამოიყენება. მაქსიმუმ დაახლოებით 256 KB-ია, ძველი ჩანაწერები თავისით იშლება;
 - კავშირის დაშიფვრის გასაღები და სერტიფიკატი. ისინი ამ კომპიუტერზე იქმნება, აქედან არსად იგზავნება და „ყველა მონაცემის წაშლის“ შემდეგაც რჩება, რომ შენახულმა ტელეფონებმა კომპიუტერი ისევ იცნონ.
 
 ეს მონაცემები ინახება ფოლდერში `%APPDATA%\netcam-desktop`. მოწყობილობის წაშლა Tvali-შივე შეგიძლიათ ნაგვის ყუთის ღილაკით, ხოლო ყველაფრის ერთად წაშლა: პროფილი → პარამეტრები → „ყველა მონაცემის წაშლა“ (ენა და ლიცენზია რჩება; ლიცენზიის წაშლა მაღაზიაშია). Tvali-ს წაშლის შემდეგ ეს ფოლდერი შეიძლება დარჩეს, ამიტომ სრულად გასასუფთავებლად ხელით წაშალეთ.
@@ -166,6 +167,7 @@ Everything is stored only inside the app and is removed when you uninstall it. Y
 - settings: language, how many phones at once, that you read the first-start notice, and the values on the Settings page;
 - a licence key, if you entered one. It contains the plan, the end date and the name or email it was issued to. The key is checked on this computer with a digital signature, without the internet;
 - the virtual camera's background picture, if you chose one (a JPEG copy of it);
+- a log of connection attempts (`network.log`): other devices' IP address, the time and the result (e.g. "encrypted connection", "refused: wrong code"). It stays on this computer, is never sent anywhere and is only for finding out why a phone cannot connect. It is at most about 256 KB; old lines are removed by themselves;
 - the connection's encryption key and certificate. They are made on this computer, are never sent anywhere, and stay after "Delete all data" so that saved phones still recognise the computer.
 
 This data is kept in the folder `%APPDATA%\netcam-desktop`. You can delete a device in Tvali with its trash-can button, or everything at once in Profile → Settings → "Delete all data" (the language and the licence stay; the licence is removed in the Shop). This folder may remain after you uninstall Tvali, so delete it by hand to remove everything.
