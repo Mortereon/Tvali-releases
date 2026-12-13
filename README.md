@@ -20,6 +20,8 @@
 > Windows-ის ინსტალერს ციფრული ხელმოწერა ჯერ არ აქვს, ამიტომ პირველ დაყენებაზე Windows შეიძლება გაფრთხილებას აჩვენოს: **More info → Run anyway**. განახლებებზე ეს აღარ ჩნდება.
 > APK-ის დასაყენებლად ტელეფონზე უნდა დაუშვათ „უცნობი წყაროდან დაყენება“. Google Play Protect-მა ან ტელეფონის სკანერმა (მაგ. Xiaomi) შეიძლება აპი შეამოწმოს, რადგან ის Google Play-დან არ არის.
 
+> **ვერსია 0.4.0-დან** კომპიუტერის Tvali ახლიდან არის დაწერილი: ბევრად პატარა და სწრაფია (ინსტალერი დაახლოებით 10 MB, ადრე 120 MB). 0.3.x ვერსია ახალზე თავად გადადის. შენახული ტელეფონები, პარამეტრები, ლიცენზია და „Tvali Camera“ რჩება.
+
 > **ვერსია 0.3.37-დან** ტელეფონის Tvali საკუთარი მუდმივი ხელმოწერითაა და Android-ში ახალი სახელი აქვს (`ge.tvali.app`). თუ 0.3.36 ან უფრო ძველი გიყენიათ, ახალი ვერსია ცალკე აპად დაიყენება. Tvali თავად შემოგთავაზებთ ძველის წაშლას, კომპიუტერები კი ერთხელ თავიდან უნდა დაამატოთ.
 
 ## შესაძლებლობები
@@ -32,6 +34,8 @@
 - **გამოსახულება იქ, სადაც გინდათ**: Tvali-ს მარჯვნივ მიბმული, ცალკე ფანჯარაში ან დამალული. დამალულ გამოსახულებას ხმაც ეთიშება.
 - **მართვა კომპიუტერიდან**, ტელეფონის ჩარჩოს ისრით გამოსაშლელ პანელში ან ცალკე ფანჯარაში გამოსახულების გვერდით: ზუმი, ფანარი, წინა/უკანა კამერა, რეზოლუცია, ფოკუსი დაწკაპუნებით, ხმის სიმაღლე, ხმაურის ჩახშობა, პაუზა და STOP.
 - **სურათის გამართვა** (Pro): ექსპოზიცია (სიკაშკაშე), თეთრის ბალანსი (ავტომატური, მზე, ღრუბლიანი, ნათურა, ფლუორესცენტული), ფოკუსი ხელით სლაიდერით და სტაბილიზაცია. რა ჩანს, ტელეფონის კამერაზეა დამოკიდებული.
+- **ავტოკადრირება** (Pro): კამერა სახეებს მიჰყვება და კადრის ცენტრში აჩერებს. ხელით ზუმი ან გადაადგილება მას გამორთავს.
+- **კავშირის ხარისხი**: ტელეფონის ჩარჩოში 1-4 ხაზი და დაყოვნება (ms). მაუსის მიტანისას ჩანს დეტალები: მონაცემების სიჩქარე, კადრები წამში და Wi-Fi სიგნალი.
 - **სარკისებრად და თავდაყირა** (ყველა პაკეტში): გამოსახულებას კომპიუტერის ეკრანზე შეაბრუნებთ. ტელეფონზე და ვირტუალურ კამერაში არაფერი იცვლება.
 - **ზუმის ჯოისტიკი**: გადიდებისას გადიდებულ ადგილს კადრში ნებისმიერ კიდემდე გადაადგილებთ.
 - **ტაიმერი** (Standard, Pro): მიუთითეთ წუთები და ტრანსლაცია დროის გასვლისას თავად გაითიშება.
@@ -41,7 +45,9 @@
 - **დაკავშირება QR კოდით**: ერთჯერადი პაროლის გვერდით QR ღილაკზე დააჭირეთ და ტელეფონზე „QR კოდის სკანირება“ აირჩიეთ. IP-ს და პაროლის აკრეფა აღარ გჭირდებათ. სკანერი ტელეფონზე მუშაობს, ინტერნეტის გარეშე.
 - **დაშიფრული კავშირი**: ვიდეო, ხმა და ბრძანებები ყოველთვის დაშიფრულია (TLS), Wi-Fi-ზეც, Tailscale-ითაც და USB-ითაც. ტელეფონი ამოწმებს, რომ ნამდვილად თქვენს კომპიუტერს უკავშირდება.
 - **უსაფრთხოება**: ერთჯერადი პაროლი და სანდო ან მეგობრული მოწყობილობები. სიებში 1-ზე მეტი მოწყობილობისას სია იკეცება.
-- **სანდო = თქვენი ტელეფონები**: სანდო მხოლოდ ის ტელეფონი შეიძლება იყოს, რომელზეც იგივე email არის შეყვანილი, რაც კომპიუტერის პროფილში (ტელეფონზე: ეკრანის ზედა ნაწილში „თქვენი email“). სანდო ტელეფონების რაოდენობა პაკეტზეა დამოკიდებული: Free 1, Standard 2, Pro 4. ადგილი რომ შეივსება, ახალი ტელეფონის დასამატებლად ჯერ ერთ-ერთი კომპიუტერიდან წაშალეთ.
+- **ორი სახის მოწყობილობა**: დადასტურებული ტელეფონი ინახება ან **სანდოდ**, ან **მეგობრულად**.
+  - **სანდო = თქვენი ტელეფონები**: შემდეგ ჯერზე პაროლისა და დადასტურების გარეშე უერთდება. სანდო მხოლოდ ის ტელეფონი შეიძლება იყოს, რომელზეც იგივე email არის შეყვანილი, რაც კომპიუტერის პროფილში (ტელეფონზე: ეკრანის ზედა ნაწილში „თქვენი email“). სანდო ტელეფონების რაოდენობა პაკეტზეა დამოკიდებული: Free 1, Standard 2, Pro 4. ადგილი რომ შეივსება, ახალი ტელეფონის დასამატებლად ჯერ ერთ-ერთი კომპიუტერიდან წაშალეთ.
+  - **მეგობრული**: ყველა სხვა ტელეფონი. შემდეგ ჯერზე პაროლი არ სჭირდება, მაგრამ კომპიუტერი ყოველ ჯერზე გკითხავთ.
 - **დაკავებული რეჟიმი**: ჩამრთველი პარამეტრების გვერდზე, სახელის ზემოთ (პარამეტრები იხსნება მთავარი ფანჯრის ზედა კუთხეში პროფილის სურათზე დაჭერით). პროფილის სურათს მწვანე რგოლი აქვს, როცა ტელეფონებს შეუძლიათ დაკავშირება, და წითელი, როცა რეჟიმი ჩართულია. ჩართვისას ვერცერთი ახალი ტელეფონი ვერ დაუკავშირდება, უკვე დაკავშირებულები მუშაობას აგრძელებენ. გამორთვისას ყველაფერი ჩვეულებრივად მუშაობს.
 - **დაბლოკვა (Ignore)**: დაბლოკილი ტელეფონი ამ კომპიუტერს ვეღარ დაუკავშირდება და არც გკითხავთ, სანამ არ განბლოკავთ.
 - **პროფილი**: მომხმარებლის სახელი, რომელსაც დაკავშირებული ტელეფონები ხედავენ, ელფოსტა, რომელიც მხოლოდ თქვენი ნებართვით ჩანს, და ენა. სურათი აირჩევა Tvali-ს საკუთარი სურათებიდან. სურათი და სახელი მთავარი ფანჯრის თავშიც ჩანს.
@@ -70,7 +76,7 @@ Pro მხოლოდ გამოწერით არის, ერთჯე
 1. დააყენეთ Tvali კომპიუტერზე და ტელეფონზე.
 2. გახსენით Tvali კომპიუტერზე. ის აჩვენებს **IP მისამართს** და **ერთჯერად პაროლს**.
 3. ტელეფონის Tvali-ში შეიყვანეთ IP მისამართი და პაროლი. ორივე მოწყობილობა ერთ Wi-Fi ქსელში უნდა იყოს.
-4. კომპიუტერზე დაადასტურეთ კავშირი. შეგიძლიათ ტელეფონი სანდოდ შეინახოთ, მაშინ შემდეგ ჯერზე პაროლი აღარ დაგჭირდებათ.
+4. კომპიუტერზე დაადასტურეთ კავშირი. თქვენი ტელეფონი (იგივე email) სანდოდ შეინახეთ და შემდეგ ჯერზე პაროლი აღარ დაგჭირდებათ. სხვისი ტელეფონი მეგობრულად ინახება.
 
 **USB კაბელით:** ტელეფონზე ჩართეთ *Developer options → USB debugging*, შეაერთეთ კაბელი და ტელეფონის Tvali-ში შეეხეთ **„კომპიუტერი USB კაბელით“**.
 
@@ -99,6 +105,8 @@ Once installed, Tvali offers new versions by itself, on the computer and on the 
 > The Windows installer has no digital signature yet, so on the first install Windows may show a warning: **More info → Run anyway**. Updates don't show it.
 > To install the APK, allow "install from unknown sources" on the phone. Google Play Protect or the phone's own scanner (e.g. Xiaomi) may check the app, because it doesn't come from Google Play.
 
+> **From version 0.4.0** the computer app is rewritten: much smaller and faster (an installer of about 10 MB instead of 120 MB). Version 0.3.x moves to it by itself; saved phones, settings, the licence and "Tvali Camera" stay.
+
 > **From version 0.3.37** the phone app is signed with Tvali's own permanent key and has a new Android name (`ge.tvali.app`). If you have 0.3.36 or older, the new version installs as a separate app: Tvali offers to remove the old one, and you add your computers again once.
 
 ### Features
@@ -112,6 +120,8 @@ Once installed, Tvali offers new versions by itself, on the computer and on the 
 - **Control from the computer**, in the panel opened with the arrow on the phone's frame or beside the picture in its own window: zoom, flashlight, front/back camera, resolution, click-to-focus, volume, noise reduction, pause and STOP.
 - **Picture settings** (Pro): exposure (brightness), white balance (auto, daylight, cloudy, indoor, fluorescent), manual focus with a slider, and stabilization. What is shown depends on the phone's camera.
 - **Mirror and upside down** (all plans): flip the picture on the computer's screen. Nothing changes on the phone or in the virtual camera.
+- **Auto-framing** (Pro): the camera follows the faces and keeps them in the middle of the frame. Zooming or moving by hand turns it off.
+- **Link quality**: 1-4 bars and the delay (ms) on the phone's frame; hover for the details: data rate, pictures per second and the Wi-Fi signal.
 - **Zoom joystick**: when zoomed in, move the zoomed area anywhere in the frame, up to every edge.
 - **Timer** (Standard, Pro): enter minutes and the stream stops by itself when the time is up.
 - **On the phone**: two-finger zoom, focus by holding a finger, a microphone button, screen lock while streaming.
@@ -120,7 +130,9 @@ Once installed, Tvali offers new versions by itself, on the computer and on the 
 - **Connect with a QR code**: press the QR button next to the one-time code and choose "Scan QR code" on the phone. No IP or code to type. The scanner runs on the phone, without the internet.
 - **Encrypted connection**: video, sound and commands are always encrypted (TLS), on Wi-Fi, over Tailscale and over USB. The phone checks that it is really talking to your computer.
 - **Security**: one-time codes and trusted or friendly devices. With more than one device a list folds up.
-- **Trusted = your own phones**: only a phone with the same email as the computer's profile can be trusted (on the phone: "Your email" at the top of the screen). How many phones can be trusted depends on the plan: Free 1, Standard 2, Pro 4. When all places are taken, remove one on the computer to add a new phone.
+- **Two kinds of devices**: an approved phone is saved as **trusted** or **friendly**.
+  - **Trusted = your own phones**: next time it connects without a code or a question. Only a phone with the same email as the computer's profile can be trusted (on the phone: "Your email" at the top of the screen). How many phones can be trusted depends on the plan: Free 1, Standard 2, Pro 4. When all places are taken, remove one on the computer to add a new phone.
+  - **Friendly**: every other phone. Next time it needs no code, but the computer asks you every time.
 - **Busy mode**: a switch on the Settings page, above your name (Settings opens with the profile picture at the top of the main window). The profile picture has a green ring while phones can connect and a red ring while busy mode is on. While it is on, no new phone can connect; phones already connected keep working. Turn it off to go back to normal.
 - **Block (Ignore)**: a blocked phone can never connect to this computer, and you are not asked, until you unblock it.
 - **Profile**: a username that connected phones see, an email shown only if you allow it, and the language. The picture is chosen from Tvali's own pictures. The picture and the name are also at the top of the main window.
@@ -149,7 +161,7 @@ Payments are not working yet. A licence key goes in Settings → Shop → Licenc
 1. Install Tvali on the computer and on the phone.
 2. Open Tvali on the computer. It shows an **IP address** and a **one-time code**.
 3. In Tvali on the phone, enter the IP address and the code. Both devices must be on the same Wi-Fi network.
-4. Approve the connection on the computer. You can save the phone as trusted, so next time no code is needed.
+4. Approve the connection on the computer. Save your own phone (same email) as trusted, so next time no code is needed; anyone else's phone is saved as friendly.
 
 **USB cable:** on the phone, turn on *Developer options → USB debugging*, connect the cable, and in Tvali on the phone tap **"Computer on USB cable"**.
 
