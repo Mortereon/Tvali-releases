@@ -1,6 +1,6 @@
 # Tvali — კონფიდენციალურობის პოლიტიკა / Privacy Policy
 
-**ძალაშია / Effective:** 2026 წლის 11 დეკემბრიდან / 11 December 2026
+**ძალაშია / Effective:** 2026 წლის 13 დეკემბრიდან / 13 December 2026
 **აპლიკაციები / Apps:** Tvali Android-ისთვის და Tvali Windows-ისთვის / Tvali for Android and Tvali for Windows
 **დეველოპერი / Developer:** Mortereon — https://github.com/Mortereon
 
@@ -45,7 +45,7 @@
 ### რა ინახება ტელეფონზე
 
 - მოწყობილობის იდენტიფიკატორი;
-- შენახული კომპიუტერები: IP მისამართი, თქვენ მიერ დარქმეული სახელი და სანდოობის საიდუმლო გასაღები;
+- შენახული კომპიუტერები: IP მისამართი, თქვენ მიერ დარქმეული სახელი, სანდოობის საიდუმლო გასაღები და კომპიუტერის დაშიფვრის გასაღების ანაბეჭდი (ამით ამოწმებს ტელეფონი, რომ ნამდვილად თქვენს კომპიუტერს უკავშირდება);
 - თქვენი ელფოსტა, თუ შეიყვანეთ;
 - პარამეტრები: ენა, რეზოლუცია, ხმა, ხმაურის ჩახშობის რეჟიმი და ის, რომ პირველ გაშვებაზე გაფრთხილება წაიკითხეთ.
 
@@ -57,13 +57,16 @@
 - დაბლოკილი მოწყობილობები: მოწყობილობის იდენტიფიკატორი, სახელი, მოდელი, IP მისამართი და დაბლოკვის თარიღი;
 - პროფილი: მომხმარებლის სახელი, ელფოსტა, „ელფოსტის ჩვენების“ ჩამრთველი და არჩეული სურათი (Tvali-ს საკუთარი სურათებიდან);
 - პარამეტრები: ენა, ერთდროულად რამდენი ტელეფონი, ის, რომ პირველ გაშვებაზე გაფრთხილება წაიკითხეთ, და პარამეტრების გვერდის მნიშვნელობები;
-- ლიცენზიის გასაღები, თუ შეიყვანეთ. მასში წერია პაკეტი, ვადა და ის სახელი ან ელფოსტა, რომელზეც გაიცა. გასაღები ამ კომპიუტერზე ციფრული ხელმოწერით მოწმდება, ინტერნეტის გარეშე.
+- ლიცენზიის გასაღები, თუ შეიყვანეთ. მასში წერია პაკეტი, ვადა და ის სახელი ან ელფოსტა, რომელზეც გაიცა. გასაღები ამ კომპიუტერზე ციფრული ხელმოწერით მოწმდება, ინტერნეტის გარეშე;
+- ვირტუალური კამერის ფონის სურათი, თუ აირჩიეთ (მისი ასლი, JPEG);
+- კავშირის დაშიფვრის გასაღები და სერტიფიკატი. ისინი ამ კომპიუტერზე იქმნება, აქედან არსად იგზავნება და „ყველა მონაცემის წაშლის“ შემდეგაც რჩება, რომ შენახულმა ტელეფონებმა კომპიუტერი ისევ იცნონ.
 
 ეს მონაცემები ინახება ფოლდერში `%APPDATA%\netcam-desktop`. მოწყობილობის წაშლა Tvali-შივე შეგიძლიათ ნაგვის ყუთის ღილაკით, ხოლო ყველაფრის ერთად წაშლა: პროფილი → პარამეტრები → „ყველა მონაცემის წაშლა“ (ენა და ლიცენზია რჩება; ლიცენზიის წაშლა მაღაზიაშია). Tvali-ს წაშლის შემდეგ ეს ფოლდერი შეიძლება დარჩეს, ამიტომ სრულად გასასუფთავებლად ხელით წაშალეთ.
 
 ### ვირტუალური კამერა და „ხმა ზარში“
 
 - **„Tvali Camera“**: ტელეფონის სურათი კომპიუტერის მეხსიერების გავლით მიდის იმ პროგრამაში, რომელშიც კამერად აირჩევთ (WhatsApp, Zoom, Discord და სხვ.). ამის შემდეგ სურათს ის პროგრამა თავისი წესებით ამუშავებს.
+- **ფონის გაბუნდოვნება ან ჩანაცვლება**: ადამიანს კადრში Google-ის MediaPipe პოულობს, რომელიც Tvali-შია ჩაშენებული და მხოლოდ ამ კომპიუტერზე მუშაობს. სურათი ამისთვის არსად იგზავნება და არც ინახება.
 - **„ხმა ზარში“**: ტელეფონის ხმა VB-CABLE-ში (VB-Audio-ს ცალკე პროგრამა) გადაეცემა და იქიდან იმ პროგრამაში მიდის, რომელშიც მიკროფონად „CABLE Output“-ს აირჩევთ.
 
 ### ინტერნეტთან კავშირი
@@ -75,14 +78,15 @@
 ### უსაფრთხოება
 
 - ახალი ტელეფონი კომპიუტერს მხოლოდ კომპიუტერზე ნაჩვენები ერთჯერადი პაროლით ან თქვენი დადასტურებით უკავშირდება. სანდო მოწყობილობას შემთხვევითი საიდუმლო გასაღები აქვს.
-- **სახლის ან ოფისის Wi-Fi-ში ვიდეო და ხმა დაშიფვრის გარეშე მიდის.** ამიტომ Tvali მხოლოდ ისეთ ქსელში გამოიყენეთ, რომელსაც ენდობით. Tailscale-ით ტრაფიკი დაშიფრულია, USB კაბელით კი ქსელში საერთოდ არ გადის.
+- **ტელეფონსა და კომპიუტერს შორის ვიდეო, ხმა და ბრძანებები დაშიფრულია (TLS 1.2+)**, Wi-Fi-შიც, Tailscale-ითაც და USB კაბელითაც. დაშიფვრის გასაღები კომპიუტერზე იქმნება. ტელეფონი მის ანაბეჭდს QR კოდიდან იგებს, ან ერთჯერადი პაროლით ამოწმებს, და შემდეგ მხოლოდ ამ გასაღების მქონე კომპიუტერს უკავშირდება.
+- QR კოდით დაკავშირება ყველაზე უსაფრთხოა. პაროლის ხელით აკრეფისას ტელეფონი გასაღებს 6-ციფრიანი პაროლით ამოწმებს. ეს ჩვეულებრივ ქსელში საკმარისია, მაგრამ ქსელში აქტიურად ჩამჯდარ თავდამსხმელს, თეორიულად, მისი გამოცნობა შეუძლია.
 - USB კავშირისთვის Tvali-ში ჩაშენებულია Google-ის `adb`. Tvali მას მხოლოდ ერთი რამისთვის იყენებს: ტელეფონის კავშირს კაბელით თქვენს კომპიუტერზე გადაამისამართებს.
 
 ### Android-ის ნებართვები
 
 | ნებართვა | რისთვის |
 |---|---|
-| კამერა | ვიდეო კომპიუტერისთვის |
+| კამერა | ვიდეო კომპიუტერისთვის; კომპიუტერის QR კოდის სკანირება (სურათი მხოლოდ ტელეფონზე მუშავდება და არ ინახება) |
 | მიკროფონი | ხმა კომპიუტერისთვის (თუ ჩართავთ) |
 | ინტერნეტი, ქსელის და Wi-Fi-ის მდგომარეობა | კომპიუტერთან კავშირი, განახლების შემოწმება, ტრაფიკის დაზოგვა მობილურ ინტერნეტზე |
 | ფონური სერვისი (კამერა, მიკროფონი), Wake lock, ბატარეის ოპტიმიზაციის გამორთვის მოთხოვნა | ტრანსლაცია არ წყდება, როცა ეკრანი ჩაქრება |
@@ -142,7 +146,7 @@ A blocked phone receives nothing from the computer except that the connection fa
 ### What is stored on the phone
 
 - the device identifier;
-- saved computers: IP address, the name you gave it, and a secret trust key;
+- saved computers: IP address, the name you gave it, a secret trust key, and the fingerprint of the computer's encryption key (so the phone can check it is really talking to your computer);
 - your email, if you entered it;
 - settings: language, resolution, sound, noise-reduction mode, and that you read the first-start notice.
 
@@ -154,13 +158,16 @@ Everything is stored only inside the app and is removed when you uninstall it. Y
 - blocked devices: device identifier, name, model, IP address and the date it was blocked;
 - profile: username, email, the "show my email" switch and the chosen picture (from Tvali's own pictures);
 - settings: language, how many phones at once, that you read the first-start notice, and the values on the Settings page;
-- a licence key, if you entered one. It contains the plan, the end date and the name or email it was issued to. The key is checked on this computer with a digital signature, without the internet.
+- a licence key, if you entered one. It contains the plan, the end date and the name or email it was issued to. The key is checked on this computer with a digital signature, without the internet;
+- the virtual camera's background picture, if you chose one (a JPEG copy of it);
+- the connection's encryption key and certificate. They are made on this computer, are never sent anywhere, and stay after "Delete all data" so that saved phones still recognise the computer.
 
 This data is kept in the folder `%APPDATA%\netcam-desktop`. You can delete a device in Tvali with its trash-can button, or everything at once in Profile → Settings → "Delete all data" (the language and the licence stay; the licence is removed in the Shop). This folder may remain after you uninstall Tvali, so delete it by hand to remove everything.
 
 ### Virtual camera and "Sound in calls"
 
 - **"Tvali Camera"**: the phone's picture passes through the computer's memory to the app you choose it in (WhatsApp, Zoom, Discord and others). From there, that app handles the picture under its own rules.
+- **Background blur or replacement**: the person in the picture is found by Google's MediaPipe, which is built into Tvali and runs only on this computer. The picture is not sent anywhere or stored for this.
 - **"Sound in calls"**: the phone's sound is handed to VB-CABLE (a separate program by VB-Audio). From there it goes to the app where you choose "CABLE Output" as the microphone.
 
 ### Internet connections
@@ -172,14 +179,15 @@ This data is kept in the folder `%APPDATA%\netcam-desktop`. You can delete a dev
 ### Security
 
 - A new phone connects only with the one-time code shown on the computer, or with your approval. A trusted device has a random secret key.
-- **On a home or office Wi-Fi network, video and sound are sent unencrypted.** Use Tvali only on networks you trust. With Tailscale the traffic is encrypted, and over a USB cable it does not go through the network at all.
+- **Video, sound and commands between the phone and the computer are encrypted (TLS 1.2+)**, on Wi-Fi, over Tailscale and over a USB cable. The encryption key is made on the computer. The phone learns its fingerprint from the QR code, or checks it with the one-time code, and from then on connects only to the computer with that key.
+- Connecting with the QR code is the safest way. When you type the code by hand, the phone checks the key with the 6-digit code. That is enough on an ordinary network, but an attacker actively sitting inside the network could, in theory, guess it.
 - For USB connections Tvali includes Google's `adb`. Tvali uses it for one thing only: to route the phone's connection over the cable to your computer.
 
 ### Android permissions
 
 | Permission | Why |
 |---|---|
-| Camera | video for the computer |
+| Camera | video for the computer; scanning the computer's QR code (the picture is processed only on the phone and not stored) |
 | Microphone | sound for the computer (if you turn it on) |
 | Internet, network and Wi-Fi state | connecting to the computer, checking for updates, data saver on mobile data |
 | Foreground service (camera, microphone), wake lock, request to ignore battery optimisation | the stream keeps running when the screen goes off |
