@@ -28,7 +28,10 @@
 - თქვენს ელფოსტას, თუ ის ტელეფონზე შეიყვანეთ. კომპიუტერი მას მხოლოდ იმის გადასაწყვეტად იყენებს, შეიძლება თუ არა ტელეფონი სანდო იყოს (სანდო მხოლოდ კომპიუტერის პროფილის იგივე ელფოსტით შეიძლება);
 - მოწყობილობის იდენტიფიკატორს. ის Android-ის იდენტიფიკატორისგან ცალმხრივი ჰეშით იქმნება, ამიტომ მისგან საწყისი იდენტიფიკატორის აღდგენა შეუძლებელია. კომპიუტერი მას თქვენი ტელეფონის საცნობად იყენებს;
 - ბატარეის დონეს, დამუხტვის მდგომარეობას და ტემპერატურას. ეს მონაცემები კომპიუტერის ეკრანზე ჩანს;
-- კამერის მდგომარეობას: ზუმი, ფანარი, რეზოლუცია, რომელი კამერაა ჩართული, ეკრანის მიმართულება.
+- კამერის მდგომარეობას: ზუმი, ფანარი, რეზოლუცია, რომელი კამერაა ჩართული, ეკრანის მიმართულება;
+- კავშირის სახეს (კაბელი, Wi-Fi ან მობილური ინტერნეტი), Wi-Fi-ზე სიგნალის სიძლიერესა და კავშირის სიჩქარეს. კომპიუტერი ამით კავშირის ხარისხის ნიშანს აჩვენებს და არ ინახავს.
+
+ავტოკადრირებისას სახეებს ტელეფონის კამერა თავად პოულობს. მხოლოდ კადრის ჩარჩო იცვლება, სახის შესახებ მონაცემები არსად იგზავნება და არ ინახება.
 
 ტელეფონის IP მისამართს კომპიუტერი კავშირიდან თავად ხედავს.
 
@@ -129,7 +132,10 @@ Only to the computer you connect to yourself:
 - your email, if you entered it on the phone. The computer uses it only to decide whether the phone can be trusted (only with the same email as the computer's profile);
 - a device identifier. It is made from Android's identifier with a one-way hash, so the original identifier cannot be recovered from it. The computer uses it to recognise your phone;
 - battery level, charging state and temperature, which are shown on the computer;
-- camera state: zoom, flashlight, resolution, which camera is on, screen orientation.
+- camera state: zoom, flashlight, resolution, which camera is on, screen orientation;
+- the kind of connection (cable, Wi-Fi or mobile data) and, on Wi-Fi, the signal strength and link speed. The computer uses them for the link quality sign and does not keep them.
+
+For auto-framing the phone's camera finds the faces itself. Only the crop of the picture changes; nothing about the faces is sent anywhere or kept.
 
 The computer sees the phone's IP address from the connection itself.
 
