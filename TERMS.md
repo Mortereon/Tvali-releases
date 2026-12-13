@@ -42,7 +42,8 @@ Tvali თქვენს **საკუთარ ტელეფონს ვე
 ### Tvali დამალვისთვის არ არის შექმნილი
 
 - ტრანსლაციის დროს Tvali შეტყობინებას აჩვენებს, რომ კამერა ჩართულია, თუ შეტყობინებები დაშვებულია. Android 12 და უფრო ახალ ვერსიებში სისტემა ეკრანის კუთხეში კამერის მწვანე ნიშანსაც აჩვენებს.
-- ეკრანის ჩაკეტვის ღილაკი ბატარეის დასაზოგად და ეკრანის დასაცავადაა გაკეთებული და არა კამერის დასამალად.
+- „თვალის“ ღილაკი ეკრანს აბნელებს ბატარეის დასაზოგად და ეკრანის დასაცავად და არა კამერის დასამალად. ბნელ ეკრანზე ზედა მარჯვენა კუთხეში მწვანე წერტილი ანთია, რომ ჩანდეს: კამერა ჩართულია.
+- თუ ტრანსლაციის დროს ტელეფონზე Tvali-ს ჩაკეცავთ, ვიდეო ჩერდება და მხოლოდ Tvali-ს ხელახლა გახსნისას გრძელდება. 5 წუთზე მეტხანს ჩაკეცილი Tvali კავშირს წყვეტს.
 - ნუ ეცდებით Tvali-ს ან ტელეფონის დამალვას იმ ადამიანებისგან, ვისაც კამერა იღებს.
 
 ### ფასიანი პაკეტები და ლიცენზიის გასაღები
@@ -99,7 +100,8 @@ Tvali turns **your own phone into a webcam**. It is made for:
 ### Tvali is not made to be hidden
 
 - While streaming, Tvali shows a notification that the camera is on, if notifications are allowed. On Android 12 and newer, the system also shows a green camera dot in the corner of the screen.
-- The screen-lock button is there to save battery and protect the screen, not to hide the camera.
+- The "eye" button darkens the screen to save battery and protect the screen, not to hide the camera. On the dark screen a green dot stays lit in the top right corner, so it is clear the camera is on.
+- If you put Tvali away on the phone (Home or another app) while streaming, the video pauses and goes on only when you open Tvali again. After 5 minutes in the background Tvali disconnects.
 - Do not try to hide Tvali or the phone from the people the camera sees.
 
 ### Paid plans and licence keys
