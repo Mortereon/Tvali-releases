@@ -95,7 +95,6 @@
 | ინტერნეტი, ქსელის და Wi-Fi-ის მდგომარეობა | კომპიუტერთან კავშირი, განახლების შემოწმება, ტრაფიკის დაზოგვა მობილურ ინტერნეტზე |
 | ფონური სერვისი (კამერა, მიკროფონი), Wake lock, ბატარეის ოპტიმიზაციის გამორთვის მოთხოვნა | ტრანსლაცია არ წყდება, როცა ეკრანი ჩაქრება |
 | შეტყობინებები | შეტყობინება, რომ ტრანსლაცია მიმდინარეობს |
-| მოწყობილობის ადმინისტრატორი (მხოლოდ ეკრანის ჩაკეტვა) | „თვალის“ ღილაკით ეკრანის ჩაკეტვა ტრანსლაციის დროს. სხვა არაფრისთვის გამოიყენება და მისი გამორთვა პარამეტრებში შეგიძლიათ |
 | აპების დაყენება | Tvali-ს განახლების დაყენება GitHub-იდან |
 
 ### ბავშვები
@@ -200,7 +199,6 @@ This data is kept in the folder `%APPDATA%\netcam-desktop`. You can delete a dev
 | Internet, network and Wi-Fi state | connecting to the computer, checking for updates, data saver on mobile data |
 | Foreground service (camera, microphone), wake lock, request to ignore battery optimisation | the stream keeps running when the screen goes off |
 | Notifications | the notice that streaming is on |
-| Device administrator (screen lock only) | locking the screen with the "eye" button while streaming. It is used for nothing else, and you can turn it off in Settings |
 | Install apps | installing a Tvali update from GitHub |
 
 ### Children
