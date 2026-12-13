@@ -39,7 +39,8 @@
 - **სარკისებრად და თავდაყირა** (ყველა პაკეტში): გამოსახულებას კომპიუტერის ეკრანზე შეაბრუნებთ. ტელეფონზე და ვირტუალურ კამერაში არაფერი იცვლება.
 - **ზუმის ჯოისტიკი**: გადიდებისას გადიდებულ ადგილს კადრში ნებისმიერ კიდემდე გადაადგილებთ.
 - **ტაიმერი** (Standard, Pro): მიუთითეთ წუთები და ტრანსლაცია დროის გასვლისას თავად გაითიშება.
-- **ტელეფონზე**: ზუმი ორი თითით, ფოკუსი თითის დაჭერით, მიკროფონის ღილაკი, ეკრანის ჩაკეტვა ტრანსლაციის დროს.
+- **ტელეფონზე**: ზუმი ორი თითით, ფოკუსი თითის დაჭერით, მიკროფონის ღილაკი. **„თვალის“ ღილაკი** ეკრანს მთლიანად აბნელებს, ტელეფონს კი არ კეტავს: ზედა მარჯვენა კუთხეში მხოლოდ პატარა მწვანე წერტილი ანთია, რომელიც აჩვენებს, რომ კამერა ჩართულია. ეკრანზე შეხებით სურათი ბრუნდება. ამისთვის Tvali-ს მოწყობილობის ადმინისტრატორის ნებართვა აღარ სჭირდება.
+- **ფარული გადაღებისგან დაცვა**: თუ ტრანსლაციის დროს ტელეფონზე Tvali-ს ჩაკეცავთ (Home ან სხვა აპი), ვიდეო ჩერდება და მხოლოდ Tvali-ს ხელახლა გახსნისას გრძელდება. 5 წუთზე მეტხანს ჩაკეცილი Tvali კავშირს წყვეტს.
 - **ტელეფონის მთავარი ეკრანი**: ზემოთ, ლოგოს ადგილას, თქვენი **პროფილია** (სურათი და სახელი), როგორც კომპიუტერზე. მასზე დაჭერით იხსნება მენიუ: **Add device with QR** (კომპიუტრის QR კოდის სკანირება), **პროფილი** (ტელეფონის მოდელი და თქვენი email) და **მაღაზია** (Free, Standard, Pro). მთავარ ეკრანზე რჩება IP და პაროლი, Connect ღილაკის ქვეშ კი შენახული კომპიუტრები.
 - **USB კაბელით კავშირი** Wi-Fi-ის გარეშე.
 - **სხვა ქსელიდან კავშირი** [Tailscale](https://tailscale.com)-ით, ტრაფიკის ავტომატური დაზოგვით.
@@ -125,7 +126,8 @@ Once installed, Tvali offers new versions by itself, on the computer and on the 
 - **Link quality**: 1-4 bars and the delay (ms) on the phone's frame; hover for the details: data rate, pictures per second and the Wi-Fi signal.
 - **Zoom joystick**: when zoomed in, move the zoomed area anywhere in the frame, up to every edge.
 - **Timer** (Standard, Pro): enter minutes and the stream stops by itself when the time is up.
-- **On the phone**: two-finger zoom, focus by holding a finger, a microphone button, screen lock while streaming.
+- **On the phone**: two-finger zoom, focus by holding a finger, a microphone button. **The "eye" button** makes the whole screen dark without locking the phone: only a small green dot stays lit in the top right corner, showing the camera is on. Tap the screen to bring the picture back. Tvali no longer needs the device administrator permission for this.
+- **Protection from secret filming**: if you put Tvali away on the phone (Home or another app) while streaming, the video pauses and goes on only when you open Tvali again. After 5 minutes in the background Tvali disconnects.
 - **The phone's home screen**: your **profile** (picture and name) is at the top, where the logo was, as on the computer. Tap it for the menu: **Add device with QR** (scan the computer's QR code), **Profile** (the phone's model and your email) and **Shop** (Free, Standard, Pro). The home screen keeps the IP and code, and the saved computers under the Connect button.
 - **USB cable connection**, no Wi-Fi needed.
 - **Connect from another network** with [Tailscale](https://tailscale.com), with automatic data saving.
