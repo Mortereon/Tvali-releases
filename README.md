@@ -26,15 +26,20 @@
 
 - **360p და HD** უფასოდ, **Full HD და 2K** Standard-ში, **4K** Pro-ში. წყლის ნიშნის გარეშე. სურათი ყოველთვის ფართოა (16:9).
 - **„Tvali Camera“** (Pro): ვირტუალური კამერა WhatsApp-ისთვის, Messenger-ისთვის, Discord-ისთვის, Zoom-ისთვის, Teams-ისთვის და ბრაუზერისთვის. მუშაობს Windows 11-ზე და Windows 10-ზე.
+- **ფონი ზარებში** (Pro): „Tvali Camera“-ში ფონს გაბუნდოვნებთ ან თქვენ მიერ არჩეული სურათით ჩაანაცვლებთ. ადამიანს კადრში Tvali თავად პოულობს. ყველაფერი ამ კომპიუტერზე კეთდება, სურათი არსად იგზავნება.
 - **ხმა**: ტელეფონის მიკროფონი კომპიუტერზე ისმის. ხმაურის ჩახშობას სამი რეჟიმი აქვს, ძლიერი რეჟიმი (Pro) ხელოვნურ ინტელექტს იყენებს. უფასო [VB-CABLE](https://vb-audio.com/Cable/)-ით ტელეფონის ხმა ზარშიც წავა მიკროფონად.
 - **რამდენიმე ტელეფონი ერთდროულად**: Standard-ში 2-მდე, Pro-ში 4-მდე. რაოდენობას სლაიდერით ირჩევთ.
 - **გამოსახულება იქ, სადაც გინდათ**: Tvali-ს მარჯვნივ მიბმული, ცალკე ფანჯარაში ან დამალული. დამალულ გამოსახულებას ხმაც ეთიშება.
 - **მართვა კომპიუტერიდან**, ტელეფონის ჩარჩოს ისრით გამოსაშლელ პანელში ან ცალკე ფანჯარაში გამოსახულების გვერდით: ზუმი, ფანარი, წინა/უკანა კამერა, რეზოლუცია, ფოკუსი დაწკაპუნებით, ხმის სიმაღლე, ხმაურის ჩახშობა, პაუზა და STOP.
+- **სურათის გამართვა** (Pro): ექსპოზიცია (სიკაშკაშე), თეთრის ბალანსი (ავტომატური, მზე, ღრუბლიანი, ნათურა, ფლუორესცენტული), ფოკუსი ხელით სლაიდერით და სტაბილიზაცია. რა ჩანს, ტელეფონის კამერაზეა დამოკიდებული.
+- **სარკისებრად და თავდაყირა** (ყველა პაკეტში): გამოსახულებას კომპიუტერის ეკრანზე შეაბრუნებთ. ტელეფონზე და ვირტუალურ კამერაში არაფერი იცვლება.
 - **ზუმის ჯოისტიკი**: გადიდებისას გადიდებულ ადგილს კადრში ნებისმიერ კიდემდე გადაადგილებთ.
 - **ტაიმერი** (Standard, Pro): მიუთითეთ წუთები და ტრანსლაცია დროის გასვლისას თავად გაითიშება.
 - **ტელეფონზე**: ზუმი ორი თითით, ფოკუსი თითის დაჭერით, მიკროფონის ღილაკი, ეკრანის ჩაკეტვა ტრანსლაციის დროს.
 - **USB კაბელით კავშირი** Wi-Fi-ის გარეშე.
 - **სხვა ქსელიდან კავშირი** [Tailscale](https://tailscale.com)-ით, ტრაფიკის ავტომატური დაზოგვით.
+- **დაკავშირება QR კოდით**: ერთჯერადი პაროლის გვერდით QR ღილაკზე დააჭირეთ და ტელეფონზე „QR კოდის სკანირება“ აირჩიეთ. IP-ს და პაროლის აკრეფა აღარ გჭირდებათ. სკანერი ტელეფონზე მუშაობს, ინტერნეტის გარეშე.
+- **დაშიფრული კავშირი**: ვიდეო, ხმა და ბრძანებები ყოველთვის დაშიფრულია (TLS), Wi-Fi-ზეც, Tailscale-ითაც და USB-ითაც. ტელეფონი ამოწმებს, რომ ნამდვილად თქვენს კომპიუტერს უკავშირდება.
 - **უსაფრთხოება**: ერთჯერადი პაროლი და სანდო ან მეგობრული მოწყობილობები. სიებში 1-ზე მეტი მოწყობილობისას სია იკეცება.
 - **სანდო = თქვენი ტელეფონები**: სანდო მხოლოდ ის ტელეფონი შეიძლება იყოს, რომელზეც იგივე email არის შეყვანილი, რაც კომპიუტერის პროფილში (ტელეფონზე: ეკრანის ზედა ნაწილში „თქვენი email“). სანდო ტელეფონების რაოდენობა პაკეტზეა დამოკიდებული: Free 1, Standard 2, Pro 4. ადგილი რომ შეივსება, ახალი ტელეფონის დასამატებლად ჯერ ერთ-ერთი კომპიუტერიდან წაშალეთ.
 - **დაკავებული რეჟიმი**: ჩამრთველი პარამეტრების გვერდზე, სახელის ზემოთ (პარამეტრები იხსნება მთავარი ფანჯრის ზედა კუთხეში პროფილის სურათზე დაჭერით). პროფილის სურათს მწვანე რგოლი აქვს, როცა ტელეფონებს შეუძლიათ დაკავშირება, და წითელი, როცა რეჟიმი ჩართულია. ჩართვისას ვერცერთი ახალი ტელეფონი ვერ დაუკავშირდება, უკვე დაკავშირებულები მუშაობას აგრძელებენ. გამორთვისას ყველაფერი ჩვეულებრივად მუშაობს.
@@ -51,11 +56,14 @@
 | 360p, HD, ხმა, USB, მართვა კომპიუტერიდან | ✓ | ✓ | ✓ |
 | Full HD, 2K, ტაიმერი | | ✓ | ✓ |
 | ტელეფონი ერთდროულად | 1 | 2 | 4 |
-| 4K, ხმაურის ძლიერი ჩახშობა, „Tvali Camera“ | | | ✓ |
+| 4K, ხმაურის ძლიერი ჩახშობა, „Tvali Camera“ ფონით, სურათის გამართვა | | | ✓ |
 | გამოწერა | | $5 / თვე | $8 / თვე |
-| ერთჯერადად, სამუდამოდ | | $59.99 (Standard პაკეტი) | $95.99 (სრული პაკეტი) |
+| ერთჯერადად, სამუდამოდ | | $59.99 (Standard პაკეტი) | არ იყიდება |
+| Standard პაკეტის მფლობელისთვის | | | $3 / თვე |
 
-გადახდა ჯერ არ მუშაობს. ლიცენზიის გასაღები შეგყავთ: პროფილი → მაღაზია → ლიცენზიის გასაღები.
+Pro მხოლოდ გამოწერით არის, ერთჯერადად არ იყიდება. ვისაც Standard პაკეტი ერთჯერადად აქვს ნაყიდი, Pro-ს გამოწერა 3$ ღირს თვეში. თუ გამოწერა დასრულდა, Standard პაკეტი რჩება.
+
+გადახდა ჯერ არ მუშაობს. ლიცენზიის გასაღები შეგყავთ: პარამეტრები → მაღაზია → ლიცენზიის გასაღები.
 
 ## როგორ დავიწყოთ
 
@@ -97,15 +105,20 @@ Once installed, Tvali offers new versions by itself, on the computer and on the 
 
 - **360p and HD** free, **Full HD and 2K** in Standard, **4K** in Pro. No watermark. The picture is always wide (16:9).
 - **"Tvali Camera"** (Pro): a virtual camera for WhatsApp, Messenger, Discord, Zoom, Teams and browsers. Works on Windows 11 and Windows 10.
+- **Background in calls** (Pro): blur the background of "Tvali Camera" or replace it with a picture you choose. Tvali finds the person in the picture by itself. Everything is done on this computer; the picture is not sent anywhere.
 - **Sound**: the phone's microphone plays on the computer. Noise reduction has three modes; the strong mode (Pro) uses AI. With the free [VB-CABLE](https://vb-audio.com/Cable/) the phone's sound can also go into calls as a microphone.
 - **Several phones at once**: up to 2 in Standard, up to 4 in Pro. Choose how many with a slider.
 - **The picture where you want it**: docked to the right of Tvali, in its own window, or hidden. A hidden picture is silent too.
 - **Control from the computer**, in the panel opened with the arrow on the phone's frame or beside the picture in its own window: zoom, flashlight, front/back camera, resolution, click-to-focus, volume, noise reduction, pause and STOP.
+- **Picture settings** (Pro): exposure (brightness), white balance (auto, daylight, cloudy, indoor, fluorescent), manual focus with a slider, and stabilization. What is shown depends on the phone's camera.
+- **Mirror and upside down** (all plans): flip the picture on the computer's screen. Nothing changes on the phone or in the virtual camera.
 - **Zoom joystick**: when zoomed in, move the zoomed area anywhere in the frame, up to every edge.
 - **Timer** (Standard, Pro): enter minutes and the stream stops by itself when the time is up.
 - **On the phone**: two-finger zoom, focus by holding a finger, a microphone button, screen lock while streaming.
 - **USB cable connection**, no Wi-Fi needed.
 - **Connect from another network** with [Tailscale](https://tailscale.com), with automatic data saving.
+- **Connect with a QR code**: press the QR button next to the one-time code and choose "Scan QR code" on the phone. No IP or code to type. The scanner runs on the phone, without the internet.
+- **Encrypted connection**: video, sound and commands are always encrypted (TLS), on Wi-Fi, over Tailscale and over USB. The phone checks that it is really talking to your computer.
 - **Security**: one-time codes and trusted or friendly devices. With more than one device a list folds up.
 - **Trusted = your own phones**: only a phone with the same email as the computer's profile can be trusted (on the phone: "Your email" at the top of the screen). How many phones can be trusted depends on the plan: Free 1, Standard 2, Pro 4. When all places are taken, remove one on the computer to add a new phone.
 - **Busy mode**: a switch on the Settings page, above your name (Settings opens with the profile picture at the top of the main window). The profile picture has a green ring while phones can connect and a red ring while busy mode is on. While it is on, no new phone can connect; phones already connected keep working. Turn it off to go back to normal.
@@ -122,11 +135,14 @@ Once installed, Tvali offers new versions by itself, on the computer and on the 
 | 360p, HD, sound, USB, control from the computer | ✓ | ✓ | ✓ |
 | Full HD, 2K, timer | | ✓ | ✓ |
 | Phones at once | 1 | 2 | 4 |
-| 4K, strong noise reduction, "Tvali Camera" | | | ✓ |
+| 4K, strong noise reduction, "Tvali Camera" with background, picture settings | | | ✓ |
 | Subscription | | $5 / month | $8 / month |
-| Once, for ever | | $59.99 (Standard package) | $95.99 (Full package) |
+| Once, for ever | | $59.99 (Standard package) | not sold |
+| For owners of the Standard package | | | $3 / month |
 
-Payments are not working yet. A licence key goes in Profile → Shop → Licence key.
+Pro is a subscription only, it is not sold once. If you bought the Standard package once, the Pro subscription costs $3 a month. When the subscription ends, the Standard package stays.
+
+Payments are not working yet. A licence key goes in Settings → Shop → Licence key.
 
 ### Getting started
 
