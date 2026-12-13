@@ -40,13 +40,14 @@
 - **ზუმის ჯოისტიკი**: გადიდებისას გადიდებულ ადგილს კადრში ნებისმიერ კიდემდე გადაადგილებთ.
 - **ტაიმერი** (Standard, Pro): მიუთითეთ წუთები და ტრანსლაცია დროის გასვლისას თავად გაითიშება.
 - **ტელეფონზე**: ზუმი ორი თითით, ფოკუსი თითის დაჭერით, მიკროფონის ღილაკი, ეკრანის ჩაკეტვა ტრანსლაციის დროს.
+- **ტელეფონის მთავარი ეკრანი**: ზემოთ QR კოდით დაკავშირება, ქვემოთ IP და პაროლი, Connect ღილაკის ქვეშ კი შენახული კომპიუტერები. ზედა მარჯვენა კუთხეში **პროფილია**: იქ ჩანს ტელეფონის მოდელი და იქვე შეიყვანთ თქვენს email-ს.
 - **USB კაბელით კავშირი** Wi-Fi-ის გარეშე.
 - **სხვა ქსელიდან კავშირი** [Tailscale](https://tailscale.com)-ით, ტრაფიკის ავტომატური დაზოგვით.
-- **დაკავშირება QR კოდით**: ერთჯერადი პაროლის გვერდით QR ღილაკზე დააჭირეთ და ტელეფონზე „QR კოდის სკანირება“ აირჩიეთ. IP-ს და პაროლის აკრეფა აღარ გჭირდებათ. სკანერი ტელეფონზე მუშაობს, ინტერნეტის გარეშე.
+- **დაკავშირება QR კოდით**: ერთჯერადი პაროლის გვერდით QR ღილაკზე დააჭირეთ და ტელეფონზე „QR კოდის სკანირება“ აირჩიეთ. IP-ს და პაროლის აკრეფა აღარ გჭირდებათ. სკანერი ტელეფონზე მუშაობს, ინტერნეტის გარეშე. როცა ტელეფონი უკავშირდება, QR ფანჯარაში ჩანს „ტელეფონი უკავშირდება…“, ხოლო დაკავშირების შემდეგ ფანჯარა თავად იხურება.
 - **დაშიფრული კავშირი**: ვიდეო, ხმა და ბრძანებები ყოველთვის დაშიფრულია (TLS), Wi-Fi-ზეც, Tailscale-ითაც და USB-ითაც. ტელეფონი ამოწმებს, რომ ნამდვილად თქვენს კომპიუტერს უკავშირდება.
 - **უსაფრთხოება**: ერთჯერადი პაროლი და სანდო ან მეგობრული მოწყობილობები. სიებში 1-ზე მეტი მოწყობილობისას სია იკეცება.
 - **ორი სახის მოწყობილობა**: დადასტურებული ტელეფონი ინახება ან **სანდოდ**, ან **მეგობრულად**.
-  - **სანდო = თქვენი ტელეფონები**: შემდეგ ჯერზე პაროლისა და დადასტურების გარეშე უერთდება. სანდო მხოლოდ ის ტელეფონი შეიძლება იყოს, რომელზეც იგივე email არის შეყვანილი, რაც კომპიუტერის პროფილში (ტელეფონზე: ეკრანის ზედა ნაწილში „თქვენი email“). სანდო ტელეფონების რაოდენობა პაკეტზეა დამოკიდებული: Free 1, Standard 2, Pro 4. ადგილი რომ შეივსება, ახალი ტელეფონის დასამატებლად ჯერ ერთ-ერთი კომპიუტერიდან წაშალეთ.
+  - **სანდო = თქვენი ტელეფონები**: შემდეგ ჯერზე პაროლისა და დადასტურების გარეშე უერთდება. სანდო მხოლოდ ის ტელეფონი შეიძლება იყოს, რომელზეც იგივე email არის შეყვანილი, რაც კომპიუტერის პროფილში (ტელეფონზე: ზედა მარჯვენა კუთხეში პროფილი → „თქვენი email“). სანდო ტელეფონების რაოდენობა პაკეტზეა დამოკიდებული: Free 1, Standard 2, Pro 4. ადგილი რომ შეივსება, ახალი ტელეფონის დასამატებლად ჯერ ერთ-ერთი კომპიუტერიდან წაშალეთ.
   - **მეგობრული**: ყველა სხვა ტელეფონი. შემდეგ ჯერზე პაროლი არ სჭირდება, მაგრამ კომპიუტერი ყოველ ჯერზე გკითხავთ.
 - **დაკავებული რეჟიმი**: ჩამრთველი პარამეტრების გვერდზე, სახელის ზემოთ (პარამეტრები იხსნება მთავარი ფანჯრის ზედა კუთხეში პროფილის სურათზე დაჭერით). პროფილის სურათს მწვანე რგოლი აქვს, როცა ტელეფონებს შეუძლიათ დაკავშირება, და წითელი, როცა რეჟიმი ჩართულია. ჩართვისას ვერცერთი ახალი ტელეფონი ვერ დაუკავშირდება, უკვე დაკავშირებულები მუშაობას აგრძელებენ. გამორთვისას ყველაფერი ჩვეულებრივად მუშაობს.
 - **დაბლოკვა (Ignore)**: დაბლოკილი ტელეფონი ამ კომპიუტერს ვეღარ დაუკავშირდება და არც გკითხავთ, სანამ არ განბლოკავთ.
@@ -125,13 +126,14 @@ Once installed, Tvali offers new versions by itself, on the computer and on the 
 - **Zoom joystick**: when zoomed in, move the zoomed area anywhere in the frame, up to every edge.
 - **Timer** (Standard, Pro): enter minutes and the stream stops by itself when the time is up.
 - **On the phone**: two-finger zoom, focus by holding a finger, a microphone button, screen lock while streaming.
+- **The phone's home screen**: connect with the QR code at the top, the IP and code below it, and the saved computers under the Connect button. **Profile** is at the top right: it shows the phone's model and holds your email.
 - **USB cable connection**, no Wi-Fi needed.
 - **Connect from another network** with [Tailscale](https://tailscale.com), with automatic data saving.
-- **Connect with a QR code**: press the QR button next to the one-time code and choose "Scan QR code" on the phone. No IP or code to type. The scanner runs on the phone, without the internet.
+- **Connect with a QR code**: press the QR button next to the one-time code and choose "Scan QR code" on the phone. No IP or code to type. The scanner runs on the phone, without the internet. While the phone connects, the QR window shows "A phone is connecting…"; once it is connected, the window closes by itself.
 - **Encrypted connection**: video, sound and commands are always encrypted (TLS), on Wi-Fi, over Tailscale and over USB. The phone checks that it is really talking to your computer.
 - **Security**: one-time codes and trusted or friendly devices. With more than one device a list folds up.
 - **Two kinds of devices**: an approved phone is saved as **trusted** or **friendly**.
-  - **Trusted = your own phones**: next time it connects without a code or a question. Only a phone with the same email as the computer's profile can be trusted (on the phone: "Your email" at the top of the screen). How many phones can be trusted depends on the plan: Free 1, Standard 2, Pro 4. When all places are taken, remove one on the computer to add a new phone.
+  - **Trusted = your own phones**: next time it connects without a code or a question. Only a phone with the same email as the computer's profile can be trusted (on the phone: Profile, top right → "Your email"). How many phones can be trusted depends on the plan: Free 1, Standard 2, Pro 4. When all places are taken, remove one on the computer to add a new phone.
   - **Friendly**: every other phone. Next time it needs no code, but the computer asks you every time.
 - **Busy mode**: a switch on the Settings page, above your name (Settings opens with the profile picture at the top of the main window). The profile picture has a green ring while phones can connect and a red ring while busy mode is on. While it is on, no new phone can connect; phones already connected keep working. Turn it off to go back to normal.
 - **Block (Ignore)**: a blocked phone can never connect to this computer, and you are not asked, until you unblock it.
