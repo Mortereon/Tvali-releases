@@ -44,7 +44,7 @@
 - **ტელეფონის მთავარი ეკრანი**: ზემოთ, ლოგოს ადგილას, თქვენი **პროფილია** (სურათი და სახელი), როგორც კომპიუტერზე. მასზე დაჭერით იხსნება მენიუ: **Add device with QR** (კომპიუტრის QR კოდის სკანირება), **პროფილი** (ტელეფონის მოდელი და თქვენი email) და **მაღაზია** (Free, Standard, Pro). მთავარ ეკრანზე რჩება IP და პაროლი, Connect ღილაკის ქვეშ კი შენახული კომპიუტრები.
 - **USB კაბელით კავშირი** Wi-Fi-ის გარეშე.
 - **სხვა ქსელიდან კავშირი** [Tailscale](https://tailscale.com)-ით, ტრაფიკის ავტომატური დაზოგვით.
-- **დაკავშირება QR კოდით**: ერთჯერადი პაროლის გვერდით QR ღილაკზე დააჭირეთ და ტელეფონზე პროფილს დააჭირეთ და „Add device with QR“ აირჩიეთ. IP-ს და პაროლის აკრეფა აღარ გჭირდებათ. სკანერი ტელეფონზე მუშაობს, ინტერნეტის გარეშე. როცა ტელეფონი უკავშირდება, QR ფანჯარაში ჩანს „ტელეფონი უკავშირდება…“, ხოლო დაკავშირების შემდეგ ფანჯარა თავად იხურება.
+- **დაკავშირება QR კოდით**: ერთჯერადი პაროლის გვერდით QR ღილაკზე დააჭირეთ და ტელეფონზე პროფილს დააჭირეთ და „Add device with QR“ აირჩიეთ. IP-ს და პაროლის აკრეფა აღარ გჭირდებათ. სკანერი ტელეფონზე მუშაობს, ინტერნეტის გარეშე. როცა ტელეფონი უკავშირდება, QR ფანჯარაში ჩანს „ტელეფონი უკავშირდება…“, ხოლო დაკავშირების შემდეგ ფანჯარა თავად იხურება. ახალი კომპიუტრის QR კოდის შემდეგ ტელეფონი გკითხავთ, დაიმახსოვროს თუ არა ის (სახელითაც), ისევე როგორც პაროლით შესვლისას.
 - **დაშიფრული კავშირი**: ვიდეო, ხმა და ბრძანებები ყოველთვის დაშიფრულია (TLS), Wi-Fi-ზეც, Tailscale-ითაც და USB-ითაც. ტელეფონი ამოწმებს, რომ ნამდვილად თქვენს კომპიუტერს უკავშირდება.
 - **უსაფრთხოება**: ერთჯერადი პაროლი და სანდო ან მეგობრული მოწყობილობები. სიებში 1-ზე მეტი მოწყობილობისას სია იკეცება.
 - **ორი სახის მოწყობილობა**: დადასტურებული ტელეფონი ინახება ან **სანდოდ**, ან **მეგობრულად**.
@@ -131,7 +131,7 @@ Once installed, Tvali offers new versions by itself, on the computer and on the 
 - **The phone's home screen**: your **profile** (picture and name) is at the top, where the logo was, as on the computer. Tap it for the menu: **Add device with QR** (scan the computer's QR code), **Profile** (the phone's model and your email) and **Shop** (Free, Standard, Pro). The home screen keeps the IP and code, and the saved computers under the Connect button.
 - **USB cable connection**, no Wi-Fi needed.
 - **Connect from another network** with [Tailscale](https://tailscale.com), with automatic data saving.
-- **Connect with a QR code**: press the QR button next to the one-time code and on the phone tap your profile and choose "Add device with QR". No IP or code to type. The scanner runs on the phone, without the internet. While the phone connects, the QR window shows "A phone is connecting…"; once it is connected, the window closes by itself.
+- **Connect with a QR code**: press the QR button next to the one-time code and on the phone tap your profile and choose "Add device with QR". No IP or code to type. The scanner runs on the phone, without the internet. While the phone connects, the QR window shows "A phone is connecting…"; once it is connected, the window closes by itself. After the QR code of a new computer, the phone asks whether to remember it (with a name), just as with the code.
 - **Encrypted connection**: video, sound and commands are always encrypted (TLS), on Wi-Fi, over Tailscale and over USB. The phone checks that it is really talking to your computer.
 - **Security**: one-time codes and trusted or friendly devices. With more than one device a list folds up.
 - **Two kinds of devices**: an approved phone is saved as **trusted** or **friendly**.
