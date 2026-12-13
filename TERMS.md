@@ -108,6 +108,7 @@ Tvali turns **your own phone into a webcam**. It is made for:
 - Payments in Tvali are **not working yet**. When they are added, the prices and conditions shown in the Shop at the time of buying apply.
 - A licence key is personal: do not publish, sell or change it. A changed key does not work.
 - A subscription key works until the date written in it; a package bought once works for ever.
+- Pro is sold as a subscription only. The lower Pro price for owners of the Standard package works only on a computer that also has that Standard package key; when the Pro subscription ends, the Standard package stays.
 
 ### Responsibility
 
