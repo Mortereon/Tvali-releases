@@ -17,7 +17,7 @@
 
 დაყენების შემდეგ ახალ ვერსიებს Tvali თავად შემოგთავაზებთ, კომპიუტერზეც და ტელეფონზეც.
 
-> Windows-ის ინსტალერს ციფრული ხელმოწერა ჯერ არ აქვს, ამიტომ პირველ დაყენებაზე Windows შეიძლება გაფრთხილებას აჩვენოს: **More info → Run anyway**. განახლებებზე ეს აღარ ჩნდება. Tvali ახალ ვერსიას თავად ეძებს. ხელით შესამოწმებლად: პროფილი → „Tvali-ს შესახებ“ → „განახლების შემოწმება“. თუ ახალი ვერსია მოიძებნა, იქვე ამოხტება ფანჯარა: „განახლება“ ან „მოგვიანებით“.
+> Windows-ის ინსტალერს ციფრული ხელმოწერა ჯერ არ აქვს, ამიტომ პირველ დაყენებაზე Windows შეიძლება გაფრთხილებას აჩვენოს: **More info → Run anyway**. განახლებებზე ეს აღარ ჩნდება. Tvali ახალ ვერსიას თავად ეძებს. ხელით შესამოწმებლად: პროფილი → „Tvali-ს შესახებ“ → „განახლების შემოწმება“. თუ ახალი ვერსია მოიძებნა, იქვე, იმავე გვერდზე გამოჩნდება „ახლავე განახლება“ და „მოგვიანებით“ (მთავარ გვერდზეც გამოჩნდება).
 > APK-ის დასაყენებლად ტელეფონზე უნდა დაუშვათ „უცნობი წყაროდან დაყენება“. Google Play Protect-მა ან ტელეფონის სკანერმა (მაგ. Xiaomi) შეიძლება აპი შეამოწმოს, რადგან ის Google Play-დან არ არის.
 
 > **ვერსია 0.4.0-დან** კომპიუტერის Tvali ახლიდან არის დაწერილი: ბევრად პატარა და სწრაფია (ინსტალერი დაახლოებით 10 MB, ადრე 120 MB). 0.3.x ვერსია ახალზე თავად გადადის. შენახული ტელეფონები, პარამეტრები, ლიცენზია და „Tvali Camera“ რჩება.
@@ -105,7 +105,7 @@ Latest version: **[Releases](https://github.com/Mortereon/Tvali-releases/release
 
 Once installed, Tvali offers new versions by itself, on the computer and on the phone.
 
-> The Windows installer has no digital signature yet, so on the first install Windows may show a warning: **More info → Run anyway**. Updates don't show it. Tvali looks for new versions by itself. To check by hand: Profile → About Tvali → Check for updates. If a new version is found, a window opens right there: Update or Later.
+> The Windows installer has no digital signature yet, so on the first install Windows may show a warning: **More info → Run anyway**. Updates don't show it. Tvali looks for new versions by itself. To check by hand: Profile → About Tvali → Check for updates. If a new version is found, Update now and Later show right there on the same page (the main page shows it too).
 > To install the APK, allow "install from unknown sources" on the phone. Google Play Protect or the phone's own scanner (e.g. Xiaomi) may check the app, because it doesn't come from Google Play.
 
 > **From version 0.4.0** the computer app is rewritten: much smaller and faster (an installer of about 10 MB instead of 120 MB). Version 0.3.x moves to it by itself; saved phones, settings, the licence and "Tvali Camera" stay.
