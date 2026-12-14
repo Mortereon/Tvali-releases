@@ -1,6 +1,6 @@
 # Tvali — კონფიდენციალურობის პოლიტიკა / Privacy Policy
 
-**ძალაშია / Effective:** 2026 წლის 13 დეკემბრიდან / 13 December 2026
+**ძალაშია / Effective:** 2026 წლის 14 დეკემბრიდან / 14 December 2026
 **აპლიკაციები / Apps:** Tvali Android-ისთვის და Tvali Windows-ისთვის / Tvali for Android and Tvali for Windows
 **დეველოპერი / Developer:** Mortereon — https://github.com/Mortereon
 
@@ -14,7 +14,7 @@
 
 - Tvali ტელეფონის კამერას და მიკროფონს **თქვენს კომპიუტერთან** აკავშირებს. ვიდეო და ხმა ტელეფონიდან **პირდაპირ თქვენს კომპიუტერზე** მიდის და ჩვენს ან სხვის სერვერზე არ გადის.
 - Tvali-ს **ანგარიში არ სჭირდება** და მასში არ არის **რეკლამა, ანალიტიკა ან მომხმარებლის თვალთვალი**.
-- Tvali **ვიდეოს და ხმას არ იწერს** და არ ინახავს.
+- Tvali ვიდეოს და ხმას **იწერს მხოლოდ მაშინ, როცა თქვენ დააჭერთ „ჩაწერას“**, და მხოლოდ ამ კომპიუტერზე, თქვენ მიერ არჩეულ საქაღალდეში. ჩანაწერი არსად იგზავნება. ჩაწერისას მთავარ ფანჯარაში წითელი „REC“ ჩანს.
 - ინტერნეტთან Tvali მხოლოდ ქვემოთ, ნაწილში „ინტერნეტთან კავშირი“, ჩამოთვლილ შემთხვევებში უკავშირდება. შრიფტები Tvali-შია ჩაშენებული და ინტერნეტიდან არ იტვირთება.
 - Tvali-ს გამოყენებამდე გაეცანით [გამოყენების წესებს](TERMS.md): ფარული გადაღება და მოსმენა ბევრ ქვეყანაში დანაშაულია.
 
@@ -62,6 +62,7 @@
 - პარამეტრები: ენა, ერთდროულად რამდენი ტელეფონი, ის, რომ პირველ გაშვებაზე გაფრთხილება წაიკითხეთ, და პარამეტრების გვერდის მნიშვნელობები;
 - ლიცენზიის გასაღები, თუ შეიყვანეთ. მასში წერია პაკეტი, ვადა და ის სახელი ან ელფოსტა, რომელზეც გაიცა. გასაღები ამ კომპიუტერზე ციფრული ხელმოწერით მოწმდება, ინტერნეტის გარეშე;
 - ვირტუალური კამერის ფონის სურათი, თუ აირჩიეთ (მისი ასლი, JPEG);
+- ჩანაწერები (MP4), მხოლოდ თუ „ჩაწერას“ დააჭერთ: თქვენ მიერ არჩეულ საქაღალდეში, დღის თარიღის საქაღალდეებში. ფაილის სახელში ჩაწერის დრო და ტელეფონის სახელია. ჩანაწერებს Tvali არ შლის: მათ თქვენ მართავთ. პარამეტრებში ინახება ამ საქაღალდის მისამართი;
 - კავშირის მცდელობების ჟურნალი (`network.log`): სხვა მოწყობილობების IP მისამართი, დრო და შედეგი (მაგ. „დაშიფრული კავშირი“, „უარი: არასწორი პაროლი“). ის მხოლოდ ამ კომპიუტერზე ინახება, არსად იგზავნება და პრობლემის მოსაძებნად გამოიყენება. მაქსიმუმ დაახლოებით 256 KB-ია, ძველი ჩანაწერები თავისით იშლება;
 - კავშირის დაშიფვრის გასაღები და სერტიფიკატი. ისინი ამ კომპიუტერზე იქმნება, აქედან არსად იგზავნება და „ყველა მონაცემის წაშლის“ შემდეგაც რჩება, რომ შენახულმა ტელეფონებმა კომპიუტერი ისევ იცნონ.
 
@@ -118,7 +119,7 @@ Tvali ბავშვებზე არ არის გათვლილი �
 
 - Tvali connects your phone's camera and microphone to **your own computer**. Video and sound go **directly from the phone to your computer**. They do not pass through any server, ours or anyone else's.
 - Tvali has **no accounts**, and contains **no ads, no analytics and no user tracking**.
-- Tvali **does not record or store** video or sound.
+- Tvali records video and sound **only when you press Record**, and only on this computer, in the folder you choose. Recordings are never sent anywhere. While recording, a red "REC" shows in the main window.
 - Tvali connects to the internet only in the cases listed below, under "Internet connections". Its fonts come with the app and are not loaded from the internet.
 - Before using Tvali, read the [Terms of Use](TERMS.md): secret filming and listening is a crime in many countries.
 
@@ -166,6 +167,7 @@ Everything is stored only inside the app and is removed when you uninstall it. Y
 - settings: language, how many phones at once, that you read the first-start notice, and the values on the Settings page;
 - a licence key, if you entered one. It contains the plan, the end date and the name or email it was issued to. The key is checked on this computer with a digital signature, without the internet;
 - the virtual camera's background picture, if you chose one (a JPEG copy of it);
+- recordings (MP4), only if you press Record: in the folder you chose, in a folder for each day's date. A file's name has the time it started and the phone's name. Tvali never deletes recordings: they are yours to manage. The settings keep that folder's path;
 - a log of connection attempts (`network.log`): other devices' IP address, the time and the result (e.g. "encrypted connection", "refused: wrong code"). It stays on this computer, is never sent anywhere and is only for finding out why a phone cannot connect. It is at most about 256 KB; old lines are removed by themselves;
 - the connection's encryption key and certificate. They are made on this computer, are never sent anywhere, and stay after "Delete all data" so that saved phones still recognise the computer.
 
